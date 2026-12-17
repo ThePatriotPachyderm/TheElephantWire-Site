@@ -1,4 +1,9 @@
 seen_utc,trade_date,ticker,company,insider,role,insider_type,shares,price,value_usd,sec_filing
+2026-12-17 13:08,2026-12-16,UXIN,Uxin Ltd,Dai Kun,"Chief Executive Officer, Director",Person,1202,0.833,1001,https://www.sec.gov/Archives/edgar/data/1764279/000149315226057131/0001493152-26-057131-index.htm
+2026-12-17 11:43,2026-12-15,YSG,Yatsen Holding Ltd,Yang Donghao,"Chief Financial Officer, Director",Person,706640,0.1254,88613,https://www.sec.gov/Archives/edgar/data/1819580/000119312526500273/0001193125-26-500273-index.htm
+2026-12-17 11:43,2026-12-16,YSG,Yatsen Holding Ltd,Yang Donghao,"Chief Financial Officer, Director",Person,706640,0.127,89743,https://www.sec.gov/Archives/edgar/data/1819580/000119312526500273/0001193125-26-500273-index.htm
+2026-12-17 11:11,2026-12-16,XTIA,"XTI Aerospace, Inc.",Evans Allan Thomas,Director,Person,100000,0.62,62000,https://www.sec.gov/Archives/edgar/data/1840143/000121390026130243/0001213900-26-130243-index.htm
+2026-12-17 11:11,2026-12-16,USAR,"USA Rare Earth, Inc.",BLITZER MICHAEL,Director,Person,600000,4.66,2796000,https://www.sec.gov/Archives/edgar/data/1970622/000145842326000014/0001458423-26-000014-index.htm
 2026-12-17 02:45,2026-12-16,REI,"RING ENERGY, INC.",McKinney Paul D.,"CEO and Chairman of the Board, Director",Person,50000,0.9127,45635,https://www.sec.gov/Archives/edgar/data/1622419/000162828026079897/0001628280-26-079897-index.htm
 2026-12-17 02:45,2026-12-14,LOBO,LOBO TECHNOLOGIES LTD.,Xu Huajian,"CEO/Chairman, Director, 10% owner",Person,5000000,0.44,2200000,https://www.sec.gov/Archives/edgar/data/1932072/000149315226057100/0001493152-26-057100-index.htm
 2026-12-17 02:23,2026-12-14,ZEO,Zeo Energy Corp.,BRIDGEWATER TIMOTHY A,"Chief Executive Officer, Director, 10% owner",Person,60000,0.1997,11982,https://www.sec.gov/Archives/edgar/data/1865506/000121390026130234/0001213900-26-130234-index.htm
