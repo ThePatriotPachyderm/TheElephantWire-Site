@@ -4,17 +4,23 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Insider Buying Today: Form 4 open-market purchases</title>
-<meta name="description" content="Company insiders buying their own stock, from SEC Form 4 filings. Last 30 days, updated daily.">
+<meta name="description" content="Company insiders buying their own stock, from SEC Form 4 filings. Last 30 days, free, refreshed twice a day.">
 <link rel="canonical" href="https://thepatriotpachyderm.github.io/TheElephantWire-Site/data/">
 <style>body{background:#050c18;color:#fff;font-family:Arial,sans-serif;max-width:1200px;margin:30px auto;padding:0 16px;line-height:1.5}
 h1,h2{color:#f4c04d}a{color:#5fa8ff}table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{border:1px solid #233;padding:4px 6px;text-align:left}th{background:#0d1a2e}td.n{text-align:right}
-.note{color:#ccc;font-size:14px}.ask{background:#13233d;padding:8px 12px;border-left:4px solid #f4c04d}</style>
+.note{color:#ccc;font-size:14px}.ask{background:#13233d;padding:8px 12px;border-left:4px solid #f4c04d}.hello{display:flex;gap:20px;align-items:center;background:#0d1a2e;border-radius:18px;padding:16px 20px;margin:10px 0 24px}.hello img{width:150px;border-radius:16px}.hello p{margin:6px 0;font-size:17px}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Insider open-market stock purchases (SEC Form 4)", "description": "Daily list of open-market stock purchases by company insiders, from SEC EDGAR Form 4 filings.", "url": "https://thepatriotpachyderm.github.io/TheElephantWire-Site/data/", "license": "https://www.sec.gov/privacy#dissemination", "isAccessibleForFree": true, "creator": {"@type": "Organization", "name": "TheElephantWire"}, "dateModified": "2026-12-17", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://thepatriotpachyderm.github.io/TheElephantWire-Site/data/insider_buys.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://thepatriotpachyderm.github.io/TheElephantWire-Site/data/insider_buys.json"}]}</script>
 </head>
 <body>
 <h1>Insider buying: Form 4 open-market purchases</h1>
-<p>Last 30 days, newest first. 2,160 purchases. Updated 2026-12-17 05:26 UTC.</p>
+<div class="hello"><img src="../edgar.png" alt="EDGAR the Transparency Elephant">
+<div><p><b>&#129372; EDGAR here.</b> I read every insider purchase filed with the SEC, so you don't have to.</p>
+<p>Other sites charge you $50 or $100 for this same data. But it is <b>public</b> data. It already belongs to you.
+So here it is: free, refreshed twice a day, forever.</p>
+<p>TheElephantWire is a freedom-of-information project: public data, free, daily and in the open.
+Thank you for your support. If the data helps you, <a href="https://ko-fi.com/patriotpachyderm">toss EDGAR a peanut on Ko-fi</a>. Anyone can give, and no pressure &#8212; just use the data!</p></div></div>
+<p>Last 30 days, newest first. 2,160 purchases. Updated 2026-12-17 06:17 UTC.</p>
 <p>Download every purchase we hold (2,160 rows): <a href="insider_buys.csv">CSV</a> · <a href="insider_buys.json">JSON</a></p>
 <table>
 <thead><tr><th>seen_utc</th><th>trade_date</th><th>ticker</th><th>company</th><th>insider</th><th>role</th><th>insider_type</th><th>shares</th><th>price</th><th>value_usd</th><th>sec_filing</th></tr></thead>
@@ -2190,6 +2196,7 @@ Every Form 4 is public on SEC EDGAR; each row here links to its filing.</p>
 That is a reason to look, not a reason to buy. Many insider purchases are followed by losses.</p>
 <p><b>Can I use this data?</b> Yes. It is public SEC data. Download the CSV or JSON, and please credit TheElephantWire.</p>
 
+<p class="ask">&#129372; Does this help you? Toss EDGAR a peanut: <a href="https://ko-fi.com/patriotpachyderm">$1 on Ko-fi</a> helps keep this public data public. No pressure. Thank you!</p>
 <p class="note">Source: SEC EDGAR Form 4 filings (public data). Open-market purchases only (code P). Not investment advice. Value = shares x reported price.</p>
 <p class="note"><a href="https://thepatriotpachyderm.github.io/TheElephantWire-Site/">TheElephantWire home</a></p>
 </body>
