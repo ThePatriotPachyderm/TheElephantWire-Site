@@ -1,0 +1,10 @@
+# TheElephantWire: insider buying data
+
+> Free daily list of open-market stock purchases by company insiders (SEC Form 4, code P).
+
+- [Recent purchases, HTML table](https://thepatriotpachyderm.github.io/TheElephantWire-Site/data/)
+- [All purchases, CSV](https://thepatriotpachyderm.github.io/TheElephantWire-Site/data/insider_buys.csv)
+- [All purchases, JSON](https://thepatriotpachyderm.github.io/TheElephantWire-Site/data/insider_buys.json)
+- [One page per ticker](https://thepatriotpachyderm.github.io/TheElephantWire-Site/data/t/HOOD.html) (data/t/<TICKER>.html)
+
+Public SEC data. Not investment advice. Please credit TheElephantWire when you use it.
