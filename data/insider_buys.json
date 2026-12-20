@@ -10336,6 +10336,32 @@
 },
 {
 "seen_utc": "2026-12-10 20:40",
+"trade_date": "2026-11-20",
+"ticker": "ELWT",
+"company": "Elauwit Connection, Inc.",
+"insider": "McDonough Daniel JR",
+"role": "Executive Chairman, Director, 10% owner",
+"insider_type": "Person",
+"shares": 1199,
+"price": 3.0,
+"value_usd": 3597,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2087255/000208725526000003/0002087255-26-000003-index.htm"
+},
+{
+"seen_utc": "2026-12-10 20:40",
+"trade_date": "2026-11-25",
+"ticker": "ELWT",
+"company": "Elauwit Connection, Inc.",
+"insider": "McDonough Daniel JR",
+"role": "Executive Chairman, Director, 10% owner",
+"insider_type": "Person",
+"shares": 2424,
+"price": 3.25,
+"value_usd": 7878,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2087255/000208725526000003/0002087255-26-000003-index.htm"
+},
+{
+"seen_utc": "2026-12-10 20:40",
 "trade_date": "2026-11-19",
 "ticker": "ELWT",
 "company": "Elauwit Connection, Inc.",
@@ -10371,32 +10397,6 @@
 "shares": 400,
 "price": 3.25,
 "value_usd": 1300,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2087255/000208725526000003/0002087255-26-000003-index.htm"
-},
-{
-"seen_utc": "2026-12-10 20:40",
-"trade_date": "2026-11-20",
-"ticker": "ELWT",
-"company": "Elauwit Connection, Inc.",
-"insider": "McDonough Daniel JR",
-"role": "Executive Chairman, Director, 10% owner",
-"insider_type": "Person",
-"shares": 1199,
-"price": 3.0,
-"value_usd": 3597,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2087255/000208725526000003/0002087255-26-000003-index.htm"
-},
-{
-"seen_utc": "2026-12-10 20:40",
-"trade_date": "2026-11-25",
-"ticker": "ELWT",
-"company": "Elauwit Connection, Inc.",
-"insider": "McDonough Daniel JR",
-"role": "Executive Chairman, Director, 10% owner",
-"insider_type": "Person",
-"shares": 2424,
-"price": 3.25,
-"value_usd": 7878,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/2087255/000208725526000003/0002087255-26-000003-index.htm"
 },
 {
@@ -15107,71 +15107,6 @@
 },
 {
 "seen_utc": "2026-12-07 20:00",
-"trade_date": "2026-11-19",
-"ticker": "TISI",
-"company": "TEAM INC",
-"insider": "Roeder Clinton William",
-"role": "Chief Financial Officer",
-"insider_type": "Person",
-"shares": 9200,
-"price": 25.5,
-"value_usd": 234600,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2141866/000214186626000008/0002141866-26-000008-index.htm"
-},
-{
-"seen_utc": "2026-12-07 20:00",
-"trade_date": "2026-11-19",
-"ticker": "TISI",
-"company": "TEAM INC",
-"insider": "Roeder Clinton William",
-"role": "Chief Financial Officer",
-"insider_type": "Person",
-"shares": 200,
-"price": 25.285,
-"value_usd": 5057,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2141866/000214186626000008/0002141866-26-000008-index.htm"
-},
-{
-"seen_utc": "2026-12-07 20:00",
-"trade_date": "2026-11-19",
-"ticker": "TISI",
-"company": "TEAM INC",
-"insider": "Roeder Clinton William",
-"role": "Chief Financial Officer",
-"insider_type": "Person",
-"shares": 100,
-"price": 25.48,
-"value_usd": 2548,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2141866/000214186626000008/0002141866-26-000008-index.htm"
-},
-{
-"seen_utc": "2026-12-07 20:00",
-"trade_date": "2026-11-19",
-"ticker": "TISI",
-"company": "TEAM INC",
-"insider": "Roeder Clinton William",
-"role": "Chief Financial Officer",
-"insider_type": "Person",
-"shares": 100,
-"price": 25.49,
-"value_usd": 2549,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2141866/000214186626000008/0002141866-26-000008-index.htm"
-},
-{
-"seen_utc": "2026-12-07 20:00",
-"trade_date": "2026-11-19",
-"ticker": "TISI",
-"company": "TEAM INC",
-"insider": "Roeder Clinton William",
-"role": "Chief Financial Officer",
-"insider_type": "Person",
-"shares": 200,
-"price": 25.345,
-"value_usd": 5069,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2141866/000214186626000008/0002141866-26-000008-index.htm"
-},
-{
-"seen_utc": "2026-12-07 20:00",
 "trade_date": "2026-11-20",
 "ticker": "TISI",
 "company": "TEAM INC",
@@ -15233,6 +15168,71 @@
 "shares": 6000,
 "price": 24.83,
 "value_usd": 148980,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2141866/000214186626000008/0002141866-26-000008-index.htm"
+},
+{
+"seen_utc": "2026-12-07 20:00",
+"trade_date": "2026-11-19",
+"ticker": "TISI",
+"company": "TEAM INC",
+"insider": "Roeder Clinton William",
+"role": "Chief Financial Officer",
+"insider_type": "Person",
+"shares": 9200,
+"price": 25.5,
+"value_usd": 234600,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2141866/000214186626000008/0002141866-26-000008-index.htm"
+},
+{
+"seen_utc": "2026-12-07 20:00",
+"trade_date": "2026-11-19",
+"ticker": "TISI",
+"company": "TEAM INC",
+"insider": "Roeder Clinton William",
+"role": "Chief Financial Officer",
+"insider_type": "Person",
+"shares": 200,
+"price": 25.285,
+"value_usd": 5057,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2141866/000214186626000008/0002141866-26-000008-index.htm"
+},
+{
+"seen_utc": "2026-12-07 20:00",
+"trade_date": "2026-11-19",
+"ticker": "TISI",
+"company": "TEAM INC",
+"insider": "Roeder Clinton William",
+"role": "Chief Financial Officer",
+"insider_type": "Person",
+"shares": 100,
+"price": 25.48,
+"value_usd": 2548,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2141866/000214186626000008/0002141866-26-000008-index.htm"
+},
+{
+"seen_utc": "2026-12-07 20:00",
+"trade_date": "2026-11-19",
+"ticker": "TISI",
+"company": "TEAM INC",
+"insider": "Roeder Clinton William",
+"role": "Chief Financial Officer",
+"insider_type": "Person",
+"shares": 100,
+"price": 25.49,
+"value_usd": 2549,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2141866/000214186626000008/0002141866-26-000008-index.htm"
+},
+{
+"seen_utc": "2026-12-07 20:00",
+"trade_date": "2026-11-19",
+"ticker": "TISI",
+"company": "TEAM INC",
+"insider": "Roeder Clinton William",
+"role": "Chief Financial Officer",
+"insider_type": "Person",
+"shares": 200,
+"price": 25.345,
+"value_usd": 5069,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/2141866/000214186626000008/0002141866-26-000008-index.htm"
 },
 {
@@ -20554,19 +20554,6 @@
 },
 {
 "seen_utc": "2026-12-01 00:08",
-"trade_date": "2026-11-19",
-"ticker": "AUNA",
-"company": "AUNA S.A.",
-"insider": "Zamora Leon Jesus",
-"role": "President, Director",
-"insider_type": "Person",
-"shares": 5000,
-"price": 4.01,
-"value_usd": 20050,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2044109/000095010326018522/0000950103-26-018522-index.htm"
-},
-{
-"seen_utc": "2026-12-01 00:08",
 "trade_date": "2026-11-24",
 "ticker": "AUNA",
 "company": "AUNA S.A.",
@@ -20576,6 +20563,19 @@
 "shares": 1400,
 "price": 3.6,
 "value_usd": 5040,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2044109/000095010326018522/0000950103-26-018522-index.htm"
+},
+{
+"seen_utc": "2026-12-01 00:08",
+"trade_date": "2026-11-19",
+"ticker": "AUNA",
+"company": "AUNA S.A.",
+"insider": "Zamora Leon Jesus",
+"role": "President, Director",
+"insider_type": "Person",
+"shares": 5000,
+"price": 4.01,
+"value_usd": 20050,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/2044109/000095010326018522/0000950103-26-018522-index.htm"
 },
 {
@@ -22179,19 +22179,6 @@
 },
 {
 "seen_utc": "2026-11-30 12:05",
-"trade_date": "2026-11-19",
-"ticker": "GDTC",
-"company": "CytoMed Therapeutics Ltd",
-"insider": "Choo Chee Kong",
-"role": "Director, 10% owner",
-"insider_type": "Person",
-"shares": 3400,
-"price": 0.8362,
-"value_usd": 2843,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1970632/000149315226054569/0001493152-26-054569-index.htm"
-},
-{
-"seen_utc": "2026-11-30 12:05",
 "trade_date": "2026-11-20",
 "ticker": "GDTC",
 "company": "CytoMed Therapeutics Ltd",
@@ -22253,6 +22240,19 @@
 "shares": 2200,
 "price": 0.8167,
 "value_usd": 1797,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1970632/000149315226054569/0001493152-26-054569-index.htm"
+},
+{
+"seen_utc": "2026-11-30 12:05",
+"trade_date": "2026-11-19",
+"ticker": "GDTC",
+"company": "CytoMed Therapeutics Ltd",
+"insider": "Choo Chee Kong",
+"role": "Director, 10% owner",
+"insider_type": "Person",
+"shares": 3400,
+"price": 0.8362,
+"value_usd": 2843,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1970632/000149315226054569/0001493152-26-054569-index.htm"
 },
 {
@@ -24155,19 +24155,6 @@
 },
 {
 "seen_utc": "2026-11-25 21:13",
-"trade_date": "2026-11-19",
-"ticker": "ASPS",
-"company": "ALTISOURCE PORTFOLIO SOLUTIONS S.A.",
-"insider": "Benefit Street Partners LLC",
-"role": "10% owner",
-"insider_type": "Entity",
-"shares": 4223,
-"price": 5.762,
-"value_usd": 24333,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1543160/000149315226054215/0001493152-26-054215-index.htm"
-},
-{
-"seen_utc": "2026-11-25 21:13",
 "trade_date": "2026-11-20",
 "ticker": "ASPS",
 "company": "ALTISOURCE PORTFOLIO SOLUTIONS S.A.",
@@ -24190,6 +24177,19 @@
 "shares": 245,
 "price": 5.633,
 "value_usd": 1380,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1543160/000149315226054215/0001493152-26-054215-index.htm"
+},
+{
+"seen_utc": "2026-11-25 21:13",
+"trade_date": "2026-11-19",
+"ticker": "ASPS",
+"company": "ALTISOURCE PORTFOLIO SOLUTIONS S.A.",
+"insider": "Benefit Street Partners LLC",
+"role": "10% owner",
+"insider_type": "Entity",
+"shares": 4223,
+"price": 5.762,
+"value_usd": 24333,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1543160/000149315226054215/0001493152-26-054215-index.htm"
 },
 {
@@ -25091,19 +25091,6 @@
 },
 {
 "seen_utc": "2026-11-25 00:39",
-"trade_date": "2026-11-19",
-"ticker": "SBMT",
-"company": "SILVER BOW MINING CORP.",
-"insider": "Maglione Marcantonio",
-"role": "Director",
-"insider_type": "Person",
-"shares": 5300,
-"price": 5.687,
-"value_usd": 30141,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2166593/000091228226001546/0000912282-26-001546-index.htm"
-},
-{
-"seen_utc": "2026-11-25 00:39",
 "trade_date": "2026-11-20",
 "ticker": "SBMT",
 "company": "SILVER BOW MINING CORP.",
@@ -25126,6 +25113,19 @@
 "shares": 1000,
 "price": 5.1,
 "value_usd": 5100,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2166593/000091228226001546/0000912282-26-001546-index.htm"
+},
+{
+"seen_utc": "2026-11-25 00:39",
+"trade_date": "2026-11-19",
+"ticker": "SBMT",
+"company": "SILVER BOW MINING CORP.",
+"insider": "Maglione Marcantonio",
+"role": "Director",
+"insider_type": "Person",
+"shares": 5300,
+"price": 5.687,
+"value_usd": 30141,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/2166593/000091228226001546/0000912282-26-001546-index.htm"
 },
 {
@@ -26157,19 +26157,6 @@
 },
 {
 "seen_utc": "2026-11-24 18:48",
-"trade_date": "2026-11-19",
-"ticker": "GRF",
-"company": "EAGLE CAPITAL GROWTH FUND, INC.",
-"insider": "SIMS LUKE E",
-"role": "President and CEO",
-"insider_type": "Person",
-"shares": 301,
-"price": 10.2068,
-"value_usd": 3072,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1038238/000103823826000002/0001038238-26-000002-index.htm"
-},
-{
-"seen_utc": "2026-11-24 18:48",
 "trade_date": "2026-11-20",
 "ticker": "GRF",
 "company": "EAGLE CAPITAL GROWTH FUND, INC.",
@@ -26179,6 +26166,19 @@
 "shares": 4500,
 "price": 10.2,
 "value_usd": 45900,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1038238/000103823826000002/0001038238-26-000002-index.htm"
+},
+{
+"seen_utc": "2026-11-24 18:48",
+"trade_date": "2026-11-19",
+"ticker": "GRF",
+"company": "EAGLE CAPITAL GROWTH FUND, INC.",
+"insider": "SIMS LUKE E",
+"role": "President and CEO",
+"insider_type": "Person",
+"shares": 301,
+"price": 10.2068,
+"value_usd": 3072,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1038238/000103823826000002/0001038238-26-000002-index.htm"
 },
 {
@@ -26521,6 +26521,32 @@
 },
 {
 "seen_utc": "2026-11-23 17:01",
+"trade_date": "2026-11-20",
+"ticker": "SLSN",
+"company": "SOLESENCE, INC.",
+"insider": "WHITMORE R JANET",
+"role": "Director",
+"insider_type": "Person",
+"shares": 4292,
+"price": 1.48,
+"value_usd": 6352,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1173970/000119312526471554/0001193125-26-471554-index.htm"
+},
+{
+"seen_utc": "2026-11-23 17:01",
+"trade_date": "2026-11-20",
+"ticker": "SLSN",
+"company": "SOLESENCE, INC.",
+"insider": "WHITMORE R JANET",
+"role": "Director",
+"insider_type": "Person",
+"shares": 7000,
+"price": 1.42,
+"value_usd": 9940,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1173970/000119312526471554/0001193125-26-471554-index.htm"
+},
+{
+"seen_utc": "2026-11-23 17:01",
 "trade_date": "2026-11-19",
 "ticker": "SLSN",
 "company": "SOLESENCE, INC.",
@@ -26625,32 +26651,6 @@
 },
 {
 "seen_utc": "2026-11-23 17:01",
-"trade_date": "2026-11-20",
-"ticker": "SLSN",
-"company": "SOLESENCE, INC.",
-"insider": "WHITMORE R JANET",
-"role": "Director",
-"insider_type": "Person",
-"shares": 4292,
-"price": 1.48,
-"value_usd": 6352,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1173970/000119312526471554/0001193125-26-471554-index.htm"
-},
-{
-"seen_utc": "2026-11-23 17:01",
-"trade_date": "2026-11-20",
-"ticker": "SLSN",
-"company": "SOLESENCE, INC.",
-"insider": "WHITMORE R JANET",
-"role": "Director",
-"insider_type": "Person",
-"shares": 7000,
-"price": 1.42,
-"value_usd": 9940,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1173970/000119312526471554/0001193125-26-471554-index.htm"
-},
-{
-"seen_utc": "2026-11-23 17:01",
 "trade_date": "2026-11-18",
 "ticker": "SLSN",
 "company": "SOLESENCE, INC.",
@@ -26729,19 +26729,6 @@
 },
 {
 "seen_utc": "2026-11-23 17:01",
-"trade_date": "2026-11-19",
-"ticker": "BG",
-"company": "Bunge Global SA",
-"insider": "Mahoney Christopher",
-"role": "Director",
-"insider_type": "Person",
-"shares": 7500,
-"price": 93.36,
-"value_usd": 700200,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2074676/000162828026075421/0001628280-26-075421-index.htm"
-},
-{
-"seen_utc": "2026-11-23 17:01",
 "trade_date": "2026-11-20",
 "ticker": "BG",
 "company": "Bunge Global SA",
@@ -26751,6 +26738,19 @@
 "shares": 5000,
 "price": 92.29,
 "value_usd": 461450,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2074676/000162828026075421/0001628280-26-075421-index.htm"
+},
+{
+"seen_utc": "2026-11-23 17:01",
+"trade_date": "2026-11-19",
+"ticker": "BG",
+"company": "Bunge Global SA",
+"insider": "Mahoney Christopher",
+"role": "Director",
+"insider_type": "Person",
+"shares": 7500,
+"price": 93.36,
+"value_usd": 700200,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/2074676/000162828026075421/0001628280-26-075421-index.htm"
 },
 {
@@ -26937,19 +26937,6 @@
 },
 {
 "seen_utc": "2026-11-23 14:19",
-"trade_date": "2026-11-19",
-"ticker": "ADAG",
-"company": "Adagene Inc.",
-"insider": "Luo Peter",
-"role": "Chief Executive Officer, Director",
-"insider_type": "Person",
-"shares": 1850,
-"price": 1.7432,
-"value_usd": 3225,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1907614/000110465926130862/0001104659-26-130862-index.htm"
-},
-{
-"seen_utc": "2026-11-23 14:19",
 "trade_date": "2026-11-20",
 "ticker": "ADAG",
 "company": "Adagene Inc.",
@@ -26959,6 +26946,19 @@
 "shares": 14650,
 "price": 1.7413,
 "value_usd": 25510,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1907614/000110465926130862/0001104659-26-130862-index.htm"
+},
+{
+"seen_utc": "2026-11-23 14:19",
+"trade_date": "2026-11-19",
+"ticker": "ADAG",
+"company": "Adagene Inc.",
+"insider": "Luo Peter",
+"role": "Chief Executive Officer, Director",
+"insider_type": "Person",
+"shares": 1850,
+"price": 1.7432,
+"value_usd": 3225,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1907614/000110465926130862/0001104659-26-130862-index.htm"
 },
 {
@@ -27171,19 +27171,6 @@
 },
 {
 "seen_utc": "2026-11-20 23:57",
-"trade_date": "2026-11-19",
-"ticker": "EP",
-"company": "EMPIRE PETROLEUM CORP",
-"insider": "Energy Evolution Master Fund, Ltd.",
-"role": "10% owner",
-"insider_type": "Entity",
-"shares": 4068,
-"price": 2.6788,
-"value_usd": 10897,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1865291/000107261326000923/0001072613-26-000923-index.htm"
-},
-{
-"seen_utc": "2026-11-20 23:57",
 "trade_date": "2026-11-20",
 "ticker": "EP",
 "company": "EMPIRE PETROLEUM CORP",
@@ -27193,6 +27180,19 @@
 "shares": 4698,
 "price": 2.6282,
 "value_usd": 12347,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1865291/000107261326000923/0001072613-26-000923-index.htm"
+},
+{
+"seen_utc": "2026-11-20 23:57",
+"trade_date": "2026-11-19",
+"ticker": "EP",
+"company": "EMPIRE PETROLEUM CORP",
+"insider": "Energy Evolution Master Fund, Ltd.",
+"role": "10% owner",
+"insider_type": "Entity",
+"shares": 4068,
+"price": 2.6788,
+"value_usd": 10897,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1865291/000107261326000923/0001072613-26-000923-index.htm"
 },
 {
@@ -27262,19 +27262,6 @@
 },
 {
 "seen_utc": "2026-11-20 22:35",
-"trade_date": "2026-11-19",
-"ticker": "LPCN",
-"company": "Lipocine Inc.",
-"insider": "Higuchi John W.",
-"role": "Director",
-"insider_type": "Person",
-"shares": 75000,
-"price": 1.5119,
-"value_usd": 113392,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1579891/000149315226053570/0001493152-26-053570-index.htm"
-},
-{
-"seen_utc": "2026-11-20 22:35",
 "trade_date": "2026-11-20",
 "ticker": "LPCN",
 "company": "Lipocine Inc.",
@@ -27284,6 +27271,19 @@
 "shares": 75000,
 "price": 1.4911,
 "value_usd": 111832,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1579891/000149315226053570/0001493152-26-053570-index.htm"
+},
+{
+"seen_utc": "2026-11-20 22:35",
+"trade_date": "2026-11-19",
+"ticker": "LPCN",
+"company": "Lipocine Inc.",
+"insider": "Higuchi John W.",
+"role": "Director",
+"insider_type": "Person",
+"shares": 75000,
+"price": 1.5119,
+"value_usd": 113392,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1579891/000149315226053570/0001493152-26-053570-index.htm"
 },
 {
@@ -27522,19 +27522,6 @@
 },
 {
 "seen_utc": "2026-11-20 21:31",
-"trade_date": "2026-11-19",
-"ticker": "PLBY",
-"company": "Playboy, Inc.",
-"insider": "Docler Holding S.a r.l.",
-"role": "Director, 10% owner",
-"insider_type": "Entity",
-"shares": 191000,
-"price": 1.2352,
-"value_usd": 235923,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2053703/000101297526001097/0001012975-26-001097-index.htm"
-},
-{
-"seen_utc": "2026-11-20 21:31",
 "trade_date": "2026-11-20",
 "ticker": "PLBY",
 "company": "Playboy, Inc.",
@@ -27544,6 +27531,19 @@
 "shares": 191000,
 "price": 1.1588,
 "value_usd": 221331,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2053703/000101297526001097/0001012975-26-001097-index.htm"
+},
+{
+"seen_utc": "2026-11-20 21:31",
+"trade_date": "2026-11-19",
+"ticker": "PLBY",
+"company": "Playboy, Inc.",
+"insider": "Docler Holding S.a r.l.",
+"role": "Director, 10% owner",
+"insider_type": "Entity",
+"shares": 191000,
+"price": 1.2352,
+"value_usd": 235923,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/2053703/000101297526001097/0001012975-26-001097-index.htm"
 },
 {
@@ -27795,19 +27795,6 @@
 },
 {
 "seen_utc": "2026-11-20 21:02",
-"trade_date": "2026-11-19",
-"ticker": "KLNG",
-"company": "Koil Energy Solutions, Inc.",
-"insider": "Intelligent Fanatics Capital Management LLC",
-"role": "10% owner",
-"insider_type": "Entity",
-"shares": 5000,
-"price": 2.4,
-"value_usd": 12000,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1816505/000179879226000008/0001798792-26-000008-index.htm"
-},
-{
-"seen_utc": "2026-11-20 21:02",
 "trade_date": "2026-11-20",
 "ticker": "KLNG",
 "company": "Koil Energy Solutions, Inc.",
@@ -27817,6 +27804,19 @@
 "shares": 2000,
 "price": 2.3,
 "value_usd": 4600,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1816505/000179879226000008/0001798792-26-000008-index.htm"
+},
+{
+"seen_utc": "2026-11-20 21:02",
+"trade_date": "2026-11-19",
+"ticker": "KLNG",
+"company": "Koil Energy Solutions, Inc.",
+"insider": "Intelligent Fanatics Capital Management LLC",
+"role": "10% owner",
+"insider_type": "Entity",
+"shares": 5000,
+"price": 2.4,
+"value_usd": 12000,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1816505/000179879226000008/0001798792-26-000008-index.htm"
 },
 {
