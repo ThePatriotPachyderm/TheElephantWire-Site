@@ -1,4 +1,21 @@
 seen_utc,trade_date,ticker,company,insider,role,insider_type,shares,price,value_usd,sec_filing
+2026-12-23 20:41,2026-12-23,CBKM,CONSUMERS BANCORP INC /OH/,Lober Ralph J II,"CEO & President, Director",Person,500,31.66,15830,https://www.sec.gov/Archives/edgar/data/1401124/000143774926040668/0001437749-26-040668-index.htm
+2026-12-23 19:30,2026-12-10,RCT,RedCloud Holdings plc,Kunz Hans Rudolf,Director,Person,13682,3.5,47887,https://www.sec.gov/Archives/edgar/data/2070779/000149315226058094/0001493152-26-058094-index.htm
+2026-12-23 19:30,2026-12-10,RCT,RedCloud Holdings plc,Senn Nikolaus Beat,Director,Person,113781,3.5,398234,https://www.sec.gov/Archives/edgar/data/2070908/000149315226058093/0001493152-26-058093-index.htm
+2026-12-23 17:56,2026-12-17,FRME,FIRST MERCHANTS CORP,KELLOGG CLARK C,Director,Person,450,32.84,14778,https://www.sec.gov/Archives/edgar/data/1785329/000178532926000019/0001785329-26-000019-index.htm
+2026-12-23 17:44,2026-12-22,GF,NEW GERMANY FUND INC,"Saba Capital Management, L.P.",10% owner,Entity,10268,9.9,101653,https://www.sec.gov/Archives/edgar/data/1510281/000151028126000571/0001510281-26-000571-index.htm
+2026-12-23 17:44,2026-12-18,ESOA,Energy Services of America CORP,REYNOLDS DOUGLAS V,"President, Director, 10% owner",Person,10800,8.17,88236,https://www.sec.gov/Archives/edgar/data/1357971/000110465926140492/0001104659-26-140492-index.htm
+2026-12-23 17:44,2026-12-21,ESOA,Energy Services of America CORP,REYNOLDS DOUGLAS V,"President, Director, 10% owner",Person,1500,8.51,12765,https://www.sec.gov/Archives/edgar/data/1357971/000110465926140492/0001104659-26-140492-index.htm
+2026-12-23 17:44,2026-12-21,ESOA,Energy Services of America CORP,REYNOLDS MARSHALL T,Director,Person,100000,8.65,865000,https://www.sec.gov/Archives/edgar/data/1357971/000110465926140490/0001104659-26-140490-index.htm
+2026-12-23 17:44,2026-12-23,BRNX,BRENX LTD.,Zimmerman Ofir,Chief Financial Officer,Person,2000,0.8346,1669,https://www.sec.gov/Archives/edgar/data/2113833/000121390026132293/0001213900-26-132293-index.htm
+2026-12-23 17:44,2026-12-23,BRNX,BRENX LTD.,Brenmiller Nir,"Chief Executive Officer, Director",Person,1876,0.81,1520,https://www.sec.gov/Archives/edgar/data/2097892/000121390026132291/0001213900-26-132291-index.htm
+2026-12-23 17:44,2026-12-23,BRNX,BRENX LTD.,Brenmiller Doron,"Chief Business Officer, Director",Person,3554,0.82,2914,https://www.sec.gov/Archives/edgar/data/2097861/000121390026132290/0001213900-26-132290-index.htm
+2026-12-23 17:44,2026-12-23,BRNX,BRENX LTD.,Sasson Avi,Chief Operations Officer,Person,3529,0.84,2964,https://www.sec.gov/Archives/edgar/data/2117759/000121390026132289/0001213900-26-132289-index.htm
+2026-12-23 16:46,2026-12-22,MXF,MEXICO FUND INC,"Saba Capital Management, L.P.",10% owner,Entity,34963,19.86,694365,https://www.sec.gov/Archives/edgar/data/1510281/000151028126000570/0001510281-26-000570-index.htm
+2026-12-23 16:45,2026-12-21,GAIA,"GAIA, INC","Carson, LLC",10% owner,Entity,70000,1.2312,86184,https://www.sec.gov/Archives/edgar/data/2165314/000216208226000010/0002162082-26-000010-index.htm
+2026-12-23 16:45,2026-12-22,GAIA,"GAIA, INC","Carson, LLC",10% owner,Entity,72905,1.2497,91109,https://www.sec.gov/Archives/edgar/data/2165314/000216208226000010/0002162082-26-000010-index.htm
+2026-12-23 16:00,2026-12-21,CODX,"Co-Diagnostics, Inc.",HRT FINANCIAL LP,10% owner,Entity,2954,0.5736,1694,https://www.sec.gov/Archives/edgar/data/1692415/000147559726000268/0001475597-26-000268-index.htm
+2026-12-23 14:50,2026-12-22,TOFB,TOFUTTI BRANDS INC,A-6684 Ltd.,10% owner,Entity,27000,0.23,6210,https://www.sec.gov/Archives/edgar/data/2167852/000149315226058023/0001493152-26-058023-index.htm
 2026-12-23 11:35,2026-12-21,OWLS,OBOOK HOLDINGS INC.,WANG HSIANG CHIH,Director,Person,10000,0.5211,5211,https://www.sec.gov/Archives/edgar/data/2114118/000211411826000002/0002114118-26-000002-index.htm
 2026-12-23 11:24,2026-12-21,YSG,Yatsen Holding Ltd,Yang Donghao,"Chief Financial Officer, Director",Person,706640,0.1255,88683,https://www.sec.gov/Archives/edgar/data/1819580/000119312526507330/0001193125-26-507330-index.htm
 2026-12-23 11:24,2026-12-22,YSG,Yatsen Holding Ltd,Yang Donghao,"Chief Financial Officer, Director",Person,706640,0.1248,88189,https://www.sec.gov/Archives/edgar/data/1819580/000119312526507330/0001193125-26-507330-index.htm
