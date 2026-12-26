@@ -13495,32 +13495,6 @@
 },
 {
 "seen_utc": "2026-12-10 20:05",
-"trade_date": "2026-11-25",
-"ticker": "ELWT",
-"company": "Elauwit Connection, Inc.",
-"insider": "Josephs Glenn M.",
-"role": "Director",
-"insider_type": "Person",
-"shares": 2989,
-"price": 3.3,
-"value_usd": 9864,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2086739/000208673926000003/0002086739-26-000003-index.htm"
-},
-{
-"seen_utc": "2026-12-10 20:05",
-"trade_date": "2026-11-25",
-"ticker": "ELWT",
-"company": "Elauwit Connection, Inc.",
-"insider": "Josephs Glenn M.",
-"role": "Director",
-"insider_type": "Person",
-"shares": 11,
-"price": 3.25,
-"value_usd": 36,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2086739/000208673926000003/0002086739-26-000003-index.htm"
-},
-{
-"seen_utc": "2026-12-10 20:05",
 "trade_date": "2026-11-30",
 "ticker": "ELWT",
 "company": "Elauwit Connection, Inc.",
@@ -13556,6 +13530,32 @@
 "shares": 50,
 "price": 3.21,
 "value_usd": 160,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2086739/000208673926000003/0002086739-26-000003-index.htm"
+},
+{
+"seen_utc": "2026-12-10 20:05",
+"trade_date": "2026-11-25",
+"ticker": "ELWT",
+"company": "Elauwit Connection, Inc.",
+"insider": "Josephs Glenn M.",
+"role": "Director",
+"insider_type": "Person",
+"shares": 2989,
+"price": 3.3,
+"value_usd": 9864,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2086739/000208673926000003/0002086739-26-000003-index.htm"
+},
+{
+"seen_utc": "2026-12-10 20:05",
+"trade_date": "2026-11-25",
+"ticker": "ELWT",
+"company": "Elauwit Connection, Inc.",
+"insider": "Josephs Glenn M.",
+"role": "Director",
+"insider_type": "Person",
+"shares": 11,
+"price": 3.25,
+"value_usd": 36,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/2086739/000208673926000003/0002086739-26-000003-index.htm"
 },
 {
@@ -18123,19 +18123,6 @@
 },
 {
 "seen_utc": "2026-12-07 21:07",
-"trade_date": "2026-11-25",
-"ticker": "PRFX",
-"company": "PRF Technologies Ltd.",
-"insider": "GELLER EHUD",
-"role": "Exec Chairman of the Board, Director",
-"insider_type": "Person",
-"shares": 30000,
-"price": 0.8,
-"value_usd": 24000,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1801834/000117891326005567/0001178913-26-005567-index.htm"
-},
-{
-"seen_utc": "2026-12-07 21:07",
 "trade_date": "2026-11-30",
 "ticker": "PRFX",
 "company": "PRF Technologies Ltd.",
@@ -18145,6 +18132,19 @@
 "shares": 40000,
 "price": 1.04,
 "value_usd": 41600,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1801834/000117891326005567/0001178913-26-005567-index.htm"
+},
+{
+"seen_utc": "2026-12-07 21:07",
+"trade_date": "2026-11-25",
+"ticker": "PRFX",
+"company": "PRF Technologies Ltd.",
+"insider": "GELLER EHUD",
+"role": "Exec Chairman of the Board, Director",
+"insider_type": "Person",
+"shares": 30000,
+"price": 0.8,
+"value_usd": 24000,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1801834/000117891326005567/0001178913-26-005567-index.htm"
 },
 {
@@ -21360,19 +21360,6 @@
 },
 {
 "seen_utc": "2026-12-02 22:41",
-"trade_date": "2026-11-25",
-"ticker": "CWD",
-"company": "CaliberCos Inc.",
-"insider": "REID JEROME ALAN JR.",
-"role": "Director",
-"insider_type": "Person",
-"shares": 10000,
-"price": 0.32,
-"value_usd": 3200,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2140691/000214069126000008/0002140691-26-000008-index.htm"
-},
-{
-"seen_utc": "2026-12-02 22:41",
 "trade_date": "2026-11-30",
 "ticker": "CWD",
 "company": "CaliberCos Inc.",
@@ -21382,6 +21369,19 @@
 "shares": 6398,
 "price": 0.31,
 "value_usd": 1983,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2140691/000214069126000008/0002140691-26-000008-index.htm"
+},
+{
+"seen_utc": "2026-12-02 22:41",
+"trade_date": "2026-11-25",
+"ticker": "CWD",
+"company": "CaliberCos Inc.",
+"insider": "REID JEROME ALAN JR.",
+"role": "Director",
+"insider_type": "Person",
+"shares": 10000,
+"price": 0.32,
+"value_usd": 3200,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/2140691/000214069126000008/0002140691-26-000008-index.htm"
 },
 {
@@ -23349,19 +23349,6 @@
 },
 {
 "seen_utc": "2026-12-01 02:04",
-"trade_date": "2026-11-25",
-"ticker": "WKHS",
-"company": "Workhorse Group Inc.",
-"insider": "Savoie Paul Timothy",
-"role": "Director",
-"insider_type": "Person",
-"shares": 2500,
-"price": 2.0,
-"value_usd": 5000,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2099292/000209929226000004/0002099292-26-000004-index.htm"
-},
-{
-"seen_utc": "2026-12-01 02:04",
 "trade_date": "2026-11-27",
 "ticker": "WKHS",
 "company": "Workhorse Group Inc.",
@@ -23375,19 +23362,6 @@
 },
 {
 "seen_utc": "2026-12-01 02:04",
-"trade_date": "2026-11-25",
-"ticker": "WKHS",
-"company": "Workhorse Group Inc.",
-"insider": "MAGNESS GARY D",
-"role": "10% owner",
-"insider_type": "Person",
-"shares": 26045,
-"price": 1.9291,
-"value_usd": 50243,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1425287/000094154226000004/0000941542-26-000004-index.htm"
-},
-{
-"seen_utc": "2026-12-01 02:04",
 "trade_date": "2026-11-27",
 "ticker": "WKHS",
 "company": "Workhorse Group Inc.",
@@ -23397,19 +23371,6 @@
 "shares": 26245,
 "price": 2.0486,
 "value_usd": 53766,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1425287/000094154226000004/0000941542-26-000004-index.htm"
-},
-{
-"seen_utc": "2026-12-01 02:04",
-"trade_date": "2026-11-25",
-"ticker": "WKHS",
-"company": "Workhorse Group Inc.",
-"insider": "MAGNESS GARY D",
-"role": "10% owner",
-"insider_type": "Person",
-"shares": 1200,
-"price": 2.06,
-"value_usd": 2472,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1425287/000094154226000004/0000941542-26-000004-index.htm"
 },
 {
@@ -23427,19 +23388,6 @@
 },
 {
 "seen_utc": "2026-12-01 02:04",
-"trade_date": "2026-11-25",
-"ticker": "WKHS",
-"company": "Workhorse Group Inc.",
-"insider": "MAGNESS GARY D",
-"role": "10% owner",
-"insider_type": "Person",
-"shares": 5185,
-"price": 1.9076,
-"value_usd": 9891,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1425287/000094154226000004/0000941542-26-000004-index.htm"
-},
-{
-"seen_utc": "2026-12-01 02:04",
 "trade_date": "2026-11-27",
 "ticker": "WKHS",
 "company": "Workhorse Group Inc.",
@@ -23453,19 +23401,6 @@
 },
 {
 "seen_utc": "2026-12-01 02:04",
-"trade_date": "2026-11-25",
-"ticker": "WKHS",
-"company": "Workhorse Group Inc.",
-"insider": "MAGNESS GARY D",
-"role": "10% owner",
-"insider_type": "Person",
-"shares": 5030,
-"price": 1.9898,
-"value_usd": 10009,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1425287/000094154226000004/0000941542-26-000004-index.htm"
-},
-{
-"seen_utc": "2026-12-01 02:04",
 "trade_date": "2026-11-27",
 "ticker": "WKHS",
 "company": "Workhorse Group Inc.",
@@ -23475,6 +23410,71 @@
 "shares": 5030,
 "price": 2.05,
 "value_usd": 10312,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1425287/000094154226000004/0000941542-26-000004-index.htm"
+},
+{
+"seen_utc": "2026-12-01 02:04",
+"trade_date": "2026-11-25",
+"ticker": "WKHS",
+"company": "Workhorse Group Inc.",
+"insider": "Savoie Paul Timothy",
+"role": "Director",
+"insider_type": "Person",
+"shares": 2500,
+"price": 2.0,
+"value_usd": 5000,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2099292/000209929226000004/0002099292-26-000004-index.htm"
+},
+{
+"seen_utc": "2026-12-01 02:04",
+"trade_date": "2026-11-25",
+"ticker": "WKHS",
+"company": "Workhorse Group Inc.",
+"insider": "MAGNESS GARY D",
+"role": "10% owner",
+"insider_type": "Person",
+"shares": 26045,
+"price": 1.9291,
+"value_usd": 50243,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1425287/000094154226000004/0000941542-26-000004-index.htm"
+},
+{
+"seen_utc": "2026-12-01 02:04",
+"trade_date": "2026-11-25",
+"ticker": "WKHS",
+"company": "Workhorse Group Inc.",
+"insider": "MAGNESS GARY D",
+"role": "10% owner",
+"insider_type": "Person",
+"shares": 1200,
+"price": 2.06,
+"value_usd": 2472,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1425287/000094154226000004/0000941542-26-000004-index.htm"
+},
+{
+"seen_utc": "2026-12-01 02:04",
+"trade_date": "2026-11-25",
+"ticker": "WKHS",
+"company": "Workhorse Group Inc.",
+"insider": "MAGNESS GARY D",
+"role": "10% owner",
+"insider_type": "Person",
+"shares": 5185,
+"price": 1.9076,
+"value_usd": 9891,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1425287/000094154226000004/0000941542-26-000004-index.htm"
+},
+{
+"seen_utc": "2026-12-01 02:04",
+"trade_date": "2026-11-25",
+"ticker": "WKHS",
+"company": "Workhorse Group Inc.",
+"insider": "MAGNESS GARY D",
+"role": "10% owner",
+"insider_type": "Person",
+"shares": 5030,
+"price": 1.9898,
+"value_usd": 10009,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1425287/000094154226000004/0000941542-26-000004-index.htm"
 },
 {
@@ -23557,19 +23557,6 @@
 },
 {
 "seen_utc": "2026-12-01 00:18",
-"trade_date": "2026-11-25",
-"ticker": "BH",
-"company": "Biglari Holdings Inc.",
-"insider": "BIGLARI, SARDAR",
-"role": "Chairman and CEO, Director, 10% owner",
-"insider_type": "Person",
-"shares": 11150,
-"price": 358.06,
-"value_usd": 3992369,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003269/0000921895-26-003269-index.htm"
-},
-{
-"seen_utc": "2026-12-01 00:18",
 "trade_date": "2026-11-30",
 "ticker": "BH",
 "company": "Biglari Holdings Inc.",
@@ -23595,17 +23582,17 @@
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003269/0000921895-26-003269-index.htm"
 },
 {
-"seen_utc": "2026-12-01 00:08",
+"seen_utc": "2026-12-01 00:18",
 "trade_date": "2026-11-25",
-"ticker": "MOBI",
-"company": "Mobia Medical, Inc.",
-"insider": "Ellison Douglas T",
-"role": "Chief Commercial Officer",
+"ticker": "BH",
+"company": "Biglari Holdings Inc.",
+"insider": "BIGLARI, SARDAR",
+"role": "Chairman and CEO, Director, 10% owner",
 "insider_type": "Person",
-"shares": 3000,
-"price": 13.33,
-"value_usd": 39990,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1489993/000119312526482442/0001193125-26-482442-index.htm"
+"shares": 11150,
+"price": 358.06,
+"value_usd": 3992369,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003269/0000921895-26-003269-index.htm"
 },
 {
 "seen_utc": "2026-12-01 00:08",
@@ -23631,6 +23618,19 @@
 "shares": 5000,
 "price": 14.27,
 "value_usd": 71350,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1489993/000119312526482442/0001193125-26-482442-index.htm"
+},
+{
+"seen_utc": "2026-12-01 00:08",
+"trade_date": "2026-11-25",
+"ticker": "MOBI",
+"company": "Mobia Medical, Inc.",
+"insider": "Ellison Douglas T",
+"role": "Chief Commercial Officer",
+"insider_type": "Person",
+"shares": 3000,
+"price": 13.33,
+"value_usd": 39990,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1489993/000119312526482442/0001193125-26-482442-index.htm"
 },
 {
@@ -23778,19 +23778,6 @@
 },
 {
 "seen_utc": "2026-11-30 23:14",
-"trade_date": "2026-11-25",
-"ticker": "FEMY",
-"company": "FEMASYS INC",
-"insider": "Moorhead John Hunnewell Jr",
-"role": "Director",
-"insider_type": "Person",
-"shares": 21652,
-"price": 1.17,
-"value_usd": 25333,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2161756/000114036126046125/0001140361-26-046125-index.htm"
-},
-{
-"seen_utc": "2026-11-30 23:14",
 "trade_date": "2026-11-30",
 "ticker": "FEMY",
 "company": "FEMASYS INC",
@@ -23800,6 +23787,19 @@
 "shares": 3500,
 "price": 1.13,
 "value_usd": 3955,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2161756/000114036126046125/0001140361-26-046125-index.htm"
+},
+{
+"seen_utc": "2026-11-30 23:14",
+"trade_date": "2026-11-25",
+"ticker": "FEMY",
+"company": "FEMASYS INC",
+"insider": "Moorhead John Hunnewell Jr",
+"role": "Director",
+"insider_type": "Person",
+"shares": 21652,
+"price": 1.17,
+"value_usd": 25333,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/2161756/000114036126046125/0001140361-26-046125-index.htm"
 },
 {
@@ -23895,19 +23895,6 @@
 },
 {
 "seen_utc": "2026-11-30 22:41",
-"trade_date": "2026-11-25",
-"ticker": "LEE",
-"company": "LEE ENTERPRISES, Inc",
-"insider": "Hoffmann David Henry",
-"role": "Director, 10% owner",
-"insider_type": "Person",
-"shares": 8741,
-"price": 6.43,
-"value_usd": 56205,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2111899/000118301026000072/0001183010-26-000072-index.htm"
-},
-{
-"seen_utc": "2026-11-30 22:41",
 "trade_date": "2026-11-27",
 "ticker": "LEE",
 "company": "LEE ENTERPRISES, Inc",
@@ -23935,6 +23922,19 @@
 {
 "seen_utc": "2026-11-30 22:41",
 "trade_date": "2026-11-25",
+"ticker": "LEE",
+"company": "LEE ENTERPRISES, Inc",
+"insider": "Hoffmann David Henry",
+"role": "Director, 10% owner",
+"insider_type": "Person",
+"shares": 8741,
+"price": 6.43,
+"value_usd": 56205,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2111899/000118301026000072/0001183010-26-000072-index.htm"
+},
+{
+"seen_utc": "2026-11-30 22:41",
+"trade_date": "2026-11-25",
 "ticker": "DOCN",
 "company": "DigitalOcean Holdings, Inc.",
 "insider": "JENSON WARREN",
@@ -23947,19 +23947,6 @@
 },
 {
 "seen_utc": "2026-11-30 22:30",
-"trade_date": "2026-11-25",
-"ticker": "ET",
-"company": "Energy Transfer LP",
-"insider": "WARREN KELCY L",
-"role": "Director",
-"insider_type": "Person",
-"shares": 400000,
-"price": 18.63,
-"value_usd": 7452000,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1276191/000119312526482256/0001193125-26-482256-index.htm"
-},
-{
-"seen_utc": "2026-11-30 22:30",
 "trade_date": "2026-11-27",
 "ticker": "ET",
 "company": "Energy Transfer LP",
@@ -23969,6 +23956,19 @@
 "shares": 600000,
 "price": 18.94,
 "value_usd": 11364000,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1276191/000119312526482256/0001193125-26-482256-index.htm"
+},
+{
+"seen_utc": "2026-11-30 22:30",
+"trade_date": "2026-11-25",
+"ticker": "ET",
+"company": "Energy Transfer LP",
+"insider": "WARREN KELCY L",
+"role": "Director",
+"insider_type": "Person",
+"shares": 400000,
+"price": 18.63,
+"value_usd": 7452000,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1276191/000119312526482256/0001193125-26-482256-index.htm"
 },
 {
@@ -24025,6 +24025,19 @@
 },
 {
 "seen_utc": "2026-11-30 22:16",
+"trade_date": "2026-11-27",
+"ticker": "MLP",
+"company": "MAUI LAND & PINEAPPLE CO INC",
+"insider": "CASE STEPHEN M",
+"role": "Director, 10% owner",
+"insider_type": "Person",
+"shares": 2000,
+"price": 13.88,
+"value_usd": 27760,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1094581/000109458126000007/0001094581-26-000007-index.htm"
+},
+{
+"seen_utc": "2026-11-30 22:16",
 "trade_date": "2026-11-25",
 "ticker": "MLP",
 "company": "MAUI LAND & PINEAPPLE CO INC",
@@ -24037,17 +24050,17 @@
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1094581/000109458126000007/0001094581-26-000007-index.htm"
 },
 {
-"seen_utc": "2026-11-30 22:16",
+"seen_utc": "2026-11-30 22:15",
 "trade_date": "2026-11-27",
-"ticker": "MLP",
-"company": "MAUI LAND & PINEAPPLE CO INC",
-"insider": "CASE STEPHEN M",
-"role": "Director, 10% owner",
+"ticker": "KYNB",
+"company": "KYNTRA BIO, INC.",
+"insider": "Wettig Thane",
+"role": "CEO, Director",
 "insider_type": "Person",
-"shares": 2000,
-"price": 13.88,
-"value_usd": 27760,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1094581/000109458126000007/0001094581-26-000007-index.htm"
+"shares": 4000,
+"price": 2.03,
+"value_usd": 8120,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1815638/000181563826000014/0001815638-26-000014-index.htm"
 },
 {
 "seen_utc": "2026-11-30 22:15",
@@ -24102,17 +24115,17 @@
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1815638/000181563826000014/0001815638-26-000014-index.htm"
 },
 {
-"seen_utc": "2026-11-30 22:15",
-"trade_date": "2026-11-27",
-"ticker": "KYNB",
-"company": "KYNTRA BIO, INC.",
-"insider": "Wettig Thane",
-"role": "CEO, Director",
+"seen_utc": "2026-11-30 22:14",
+"trade_date": "2026-11-30",
+"ticker": "SQFTW",
+"company": "Presidio Property Trust, Inc.",
+"insider": "Heilbron Jack Kendrick",
+"role": "Chief Executive Officer, Director",
 "insider_type": "Person",
-"shares": 4000,
-"price": 2.03,
-"value_usd": 8120,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1815638/000181563826000014/0001815638-26-000014-index.htm"
+"shares": 1000,
+"price": 3.7,
+"value_usd": 3700,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1437208/000143774926038472/0001437749-26-038472-index.htm"
 },
 {
 "seen_utc": "2026-11-30 22:14",
@@ -24125,19 +24138,6 @@
 "shares": 112,
 "price": 3.68,
 "value_usd": 412,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1437208/000143774926038472/0001437749-26-038472-index.htm"
-},
-{
-"seen_utc": "2026-11-30 22:14",
-"trade_date": "2026-11-30",
-"ticker": "SQFTW",
-"company": "Presidio Property Trust, Inc.",
-"insider": "Heilbron Jack Kendrick",
-"role": "Chief Executive Officer, Director",
-"insider_type": "Person",
-"shares": 1000,
-"price": 3.7,
-"value_usd": 3700,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1437208/000143774926038472/0001437749-26-038472-index.htm"
 },
 {
@@ -24337,19 +24337,6 @@
 },
 {
 "seen_utc": "2026-11-30 21:49",
-"trade_date": "2026-11-25",
-"ticker": "OPNW",
-"company": "OpenWorld, Inc.",
-"insider": "Stedham Adam H",
-"role": "President, Precision Logistics",
-"insider_type": "Person",
-"shares": 2915,
-"price": 0.49,
-"value_usd": 1428,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1723447/000089183926000511/0000891839-26-000511-index.htm"
-},
-{
-"seen_utc": "2026-11-30 21:49",
 "trade_date": "2026-11-27",
 "ticker": "OPNW",
 "company": "OpenWorld, Inc.",
@@ -24372,6 +24359,19 @@
 "shares": 18365,
 "price": 0.5,
 "value_usd": 9182,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1723447/000089183926000511/0000891839-26-000511-index.htm"
+},
+{
+"seen_utc": "2026-11-30 21:49",
+"trade_date": "2026-11-25",
+"ticker": "OPNW",
+"company": "OpenWorld, Inc.",
+"insider": "Stedham Adam H",
+"role": "President, Precision Logistics",
+"insider_type": "Person",
+"shares": 2915,
+"price": 0.49,
+"value_usd": 1428,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1723447/000089183926000511/0000891839-26-000511-index.htm"
 },
 {
@@ -24402,6 +24402,19 @@
 },
 {
 "seen_utc": "2026-11-30 21:34",
+"trade_date": "2026-11-27",
+"ticker": "INR",
+"company": "INFINITY NATURAL RESOURCES, INC.",
+"insider": "GRAY STEVEN D",
+"role": "Director",
+"insider_type": "Person",
+"shares": 3000,
+"price": 11.68,
+"value_usd": 35040,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2029118/000202911826000138/0002029118-26-000138-index.htm"
+},
+{
+"seen_utc": "2026-11-30 21:34",
 "trade_date": "2026-11-25",
 "ticker": "INR",
 "company": "INFINITY NATURAL RESOURCES, INC.",
@@ -24416,15 +24429,15 @@
 {
 "seen_utc": "2026-11-30 21:34",
 "trade_date": "2026-11-27",
-"ticker": "INR",
-"company": "INFINITY NATURAL RESOURCES, INC.",
-"insider": "GRAY STEVEN D",
-"role": "Director",
+"ticker": "DCM",
+"company": "DeFi Capital Markets, Inc.",
+"insider": "AULT MILTON C III",
+"role": "Director, 10% owner",
 "insider_type": "Person",
-"shares": 3000,
-"price": 11.68,
-"value_usd": 35040,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2029118/000202911826000138/0002029118-26-000138-index.htm"
+"shares": 5000,
+"price": 3.5147,
+"value_usd": 17574,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1212502/000121465926014877/0001214659-26-014877-index.htm"
 },
 {
 "seen_utc": "2026-11-30 21:34",
@@ -24450,19 +24463,6 @@
 "shares": 7209,
 "price": 3.4992,
 "value_usd": 25226,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1212502/000121465926014877/0001214659-26-014877-index.htm"
-},
-{
-"seen_utc": "2026-11-30 21:34",
-"trade_date": "2026-11-27",
-"ticker": "DCM",
-"company": "DeFi Capital Markets, Inc.",
-"insider": "AULT MILTON C III",
-"role": "Director, 10% owner",
-"insider_type": "Person",
-"shares": 5000,
-"price": 3.5147,
-"value_usd": 17574,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1212502/000121465926014877/0001214659-26-014877-index.htm"
 },
 {
@@ -24519,6 +24519,19 @@
 },
 {
 "seen_utc": "2026-11-30 21:21",
+"trade_date": "2026-11-27",
+"ticker": "LFT",
+"company": "Lument Finance Trust, Inc.",
+"insider": "Hunt James Christopher",
+"role": "Director",
+"insider_type": "Person",
+"shares": 3945,
+"price": 3.63,
+"value_usd": 14320,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1727207/000172720726000010/0001727207-26-000010-index.htm"
+},
+{
+"seen_utc": "2026-11-30 21:21",
 "trade_date": "2026-11-25",
 "ticker": "LFT",
 "company": "Lument Finance Trust, Inc.",
@@ -24554,19 +24567,6 @@
 "shares": 5240,
 "price": 3.3,
 "value_usd": 17292,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1727207/000172720726000010/0001727207-26-000010-index.htm"
-},
-{
-"seen_utc": "2026-11-30 21:21",
-"trade_date": "2026-11-27",
-"ticker": "LFT",
-"company": "Lument Finance Trust, Inc.",
-"insider": "Hunt James Christopher",
-"role": "Director",
-"insider_type": "Person",
-"shares": 3945,
-"price": 3.63,
-"value_usd": 14320,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1727207/000172720726000010/0001727207-26-000010-index.htm"
 },
 {
@@ -24610,19 +24610,6 @@
 },
 {
 "seen_utc": "2026-11-30 21:09",
-"trade_date": "2026-11-25",
-"ticker": "PNNT",
-"company": "PENNANTPARK INVESTMENT CORP",
-"insider": "PENN ARTHUR H",
-"role": "Chairman, Director",
-"insider_type": "Person",
-"shares": 45000,
-"price": 2.8656,
-"value_usd": 128952,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1383414/000119312526482015/0001193125-26-482015-index.htm"
-},
-{
-"seen_utc": "2026-11-30 21:09",
 "trade_date": "2026-11-27",
 "ticker": "PNNT",
 "company": "PENNANTPARK INVESTMENT CORP",
@@ -24632,6 +24619,19 @@
 "shares": 25000,
 "price": 2.9572,
 "value_usd": 73930,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1383414/000119312526482015/0001193125-26-482015-index.htm"
+},
+{
+"seen_utc": "2026-11-30 21:09",
+"trade_date": "2026-11-25",
+"ticker": "PNNT",
+"company": "PENNANTPARK INVESTMENT CORP",
+"insider": "PENN ARTHUR H",
+"role": "Chairman, Director",
+"insider_type": "Person",
+"shares": 45000,
+"price": 2.8656,
+"value_usd": 128952,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1383414/000119312526482015/0001193125-26-482015-index.htm"
 },
 {
@@ -24649,19 +24649,6 @@
 },
 {
 "seen_utc": "2026-11-30 21:09",
-"trade_date": "2026-11-25",
-"ticker": "PFLT",
-"company": "PennantPark Floating Rate Capital Ltd.",
-"insider": "PENN ARTHUR H",
-"role": "Chairman and CEO, Director",
-"insider_type": "Person",
-"shares": 20000,
-"price": 6.3968,
-"value_usd": 127936,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526482016/0001193125-26-482016-index.htm"
-},
-{
-"seen_utc": "2026-11-30 21:09",
 "trade_date": "2026-11-27",
 "ticker": "PFLT",
 "company": "PennantPark Floating Rate Capital Ltd.",
@@ -24671,6 +24658,19 @@
 "shares": 12000,
 "price": 6.5833,
 "value_usd": 79000,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526482016/0001193125-26-482016-index.htm"
+},
+{
+"seen_utc": "2026-11-30 21:09",
+"trade_date": "2026-11-25",
+"ticker": "PFLT",
+"company": "PennantPark Floating Rate Capital Ltd.",
+"insider": "PENN ARTHUR H",
+"role": "Chairman and CEO, Director",
+"insider_type": "Person",
+"shares": 20000,
+"price": 6.3968,
+"value_usd": 127936,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526482016/0001193125-26-482016-index.htm"
 },
 {
@@ -24688,6 +24688,19 @@
 },
 {
 "seen_utc": "2026-11-30 21:08",
+"trade_date": "2026-11-27",
+"ticker": "EP",
+"company": "EMPIRE PETROLEUM CORP",
+"insider": "Energy Evolution Master Fund, Ltd.",
+"role": "10% owner",
+"insider_type": "Entity",
+"shares": 4165,
+"price": 3.2372,
+"value_usd": 13483,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1865291/000107261326000932/0001072613-26-000932-index.htm"
+},
+{
+"seen_utc": "2026-11-30 21:08",
 "trade_date": "2026-11-25",
 "ticker": "EP",
 "company": "EMPIRE PETROLEUM CORP",
@@ -24702,15 +24715,41 @@
 {
 "seen_utc": "2026-11-30 21:08",
 "trade_date": "2026-11-27",
-"ticker": "EP",
-"company": "EMPIRE PETROLEUM CORP",
-"insider": "Energy Evolution Master Fund, Ltd.",
-"role": "10% owner",
-"insider_type": "Entity",
-"shares": 4165,
-"price": 3.2372,
-"value_usd": 13483,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1865291/000107261326000932/0001072613-26-000932-index.htm"
+"ticker": "DRIO",
+"company": "DarioHealth Corp.",
+"insider": "MCGRATH DENNIS M",
+"role": "Director",
+"insider_type": "Person",
+"shares": 3000,
+"price": 1.705,
+"value_usd": 5115,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1533998/000110465926132810/0001104659-26-132810-index.htm"
+},
+{
+"seen_utc": "2026-11-30 21:08",
+"trade_date": "2026-11-30",
+"ticker": "DRIO",
+"company": "DarioHealth Corp.",
+"insider": "MCGRATH DENNIS M",
+"role": "Director",
+"insider_type": "Person",
+"shares": 6000,
+"price": 1.82,
+"value_usd": 10920,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1533998/000110465926132810/0001104659-26-132810-index.htm"
+},
+{
+"seen_utc": "2026-11-30 21:08",
+"trade_date": "2026-11-27",
+"ticker": "DRIO",
+"company": "DarioHealth Corp.",
+"insider": "PALUMBO JOHN R",
+"role": "Director",
+"insider_type": "Person",
+"shares": 1285,
+"price": 1.7278,
+"value_usd": 2220,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1533998/000110465926132809/0001104659-26-132809-index.htm"
 },
 {
 "seen_utc": "2026-11-30 21:08",
@@ -24753,32 +24792,6 @@
 },
 {
 "seen_utc": "2026-11-30 21:08",
-"trade_date": "2026-11-27",
-"ticker": "DRIO",
-"company": "DarioHealth Corp.",
-"insider": "MCGRATH DENNIS M",
-"role": "Director",
-"insider_type": "Person",
-"shares": 3000,
-"price": 1.705,
-"value_usd": 5115,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1533998/000110465926132810/0001104659-26-132810-index.htm"
-},
-{
-"seen_utc": "2026-11-30 21:08",
-"trade_date": "2026-11-30",
-"ticker": "DRIO",
-"company": "DarioHealth Corp.",
-"insider": "MCGRATH DENNIS M",
-"role": "Director",
-"insider_type": "Person",
-"shares": 6000,
-"price": 1.82,
-"value_usd": 10920,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1533998/000110465926132810/0001104659-26-132810-index.htm"
-},
-{
-"seen_utc": "2026-11-30 21:08",
 "trade_date": "2026-11-25",
 "ticker": "DRIO",
 "company": "DarioHealth Corp.",
@@ -24789,32 +24802,6 @@
 "price": 1.5469,
 "value_usd": 18202,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1533998/000110465926132809/0001104659-26-132809-index.htm"
-},
-{
-"seen_utc": "2026-11-30 21:08",
-"trade_date": "2026-11-27",
-"ticker": "DRIO",
-"company": "DarioHealth Corp.",
-"insider": "PALUMBO JOHN R",
-"role": "Director",
-"insider_type": "Person",
-"shares": 1285,
-"price": 1.7278,
-"value_usd": 2220,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1533998/000110465926132809/0001104659-26-132809-index.htm"
-},
-{
-"seen_utc": "2026-11-30 21:08",
-"trade_date": "2026-11-25-05:00",
-"ticker": "CELZ",
-"company": "CREATIVE MEDICAL TECHNOLOGY HOLDINGS, INC.",
-"insider": "Warbington Timothy",
-"role": "President & CEO, Director, 10% owner",
-"insider_type": "Person",
-"shares": 5000,
-"price": 0.5,
-"value_usd": 2500,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1674492/000147793226007340/0001477932-26-007340-index.htm"
 },
 {
 "seen_utc": "2026-11-30 21:08",
@@ -24869,6 +24856,19 @@
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1674492/000147793226007340/0001477932-26-007340-index.htm"
 },
 {
+"seen_utc": "2026-11-30 21:08",
+"trade_date": "2026-11-25-05:00",
+"ticker": "CELZ",
+"company": "CREATIVE MEDICAL TECHNOLOGY HOLDINGS, INC.",
+"insider": "Warbington Timothy",
+"role": "President & CEO, Director, 10% owner",
+"insider_type": "Person",
+"shares": 5000,
+"price": 0.5,
+"value_usd": 2500,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1674492/000147793226007340/0001477932-26-007340-index.htm"
+},
+{
 "seen_utc": "2026-11-30 20:56",
 "trade_date": "2026-11-25",
 "ticker": "AVX",
@@ -24896,19 +24896,6 @@
 },
 {
 "seen_utc": "2026-11-30 19:04",
-"trade_date": "2026-11-25",
-"ticker": "XBIT",
-"company": "XBiotech Inc.",
-"insider": "Kuendig Thomas Martin",
-"role": "Director",
-"insider_type": "Person",
-"shares": 18964,
-"price": 1.928,
-"value_usd": 36563,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2088590/000119312526481480/0001193125-26-481480-index.htm"
-},
-{
-"seen_utc": "2026-11-30 19:04",
 "trade_date": "2026-11-27",
 "ticker": "XBIT",
 "company": "XBiotech Inc.",
@@ -24918,6 +24905,19 @@
 "shares": 6940,
 "price": 1.9473,
 "value_usd": 13514,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2088590/000119312526481480/0001193125-26-481480-index.htm"
+},
+{
+"seen_utc": "2026-11-30 19:04",
+"trade_date": "2026-11-25",
+"ticker": "XBIT",
+"company": "XBiotech Inc.",
+"insider": "Kuendig Thomas Martin",
+"role": "Director",
+"insider_type": "Person",
+"shares": 18964,
+"price": 1.928,
+"value_usd": 36563,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/2088590/000119312526481480/0001193125-26-481480-index.htm"
 },
 {
@@ -24948,19 +24948,6 @@
 },
 {
 "seen_utc": "2026-11-30 18:31",
-"trade_date": "2026-11-25",
-"ticker": "VANI",
-"company": "Vivani Medical, Inc.",
-"insider": "Williams Gregg",
-"role": "Director, 10% owner",
-"insider_type": "Person",
-"shares": 20104,
-"price": 1.32,
-"value_usd": 26537,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1624919/000175392626002260/0001753926-26-002260-index.htm"
-},
-{
-"seen_utc": "2026-11-30 18:31",
 "trade_date": "2026-11-27",
 "ticker": "VANI",
 "company": "Vivani Medical, Inc.",
@@ -24973,17 +24960,17 @@
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1624919/000175392626002260/0001753926-26-002260-index.htm"
 },
 {
-"seen_utc": "2026-11-30 17:46",
+"seen_utc": "2026-11-30 18:31",
 "trade_date": "2026-11-25",
-"ticker": "BBCI",
-"company": "Bradbury Capital Inc.",
-"insider": "LOO SEE YUEN",
-"role": "Chief Executive Officer, Director, 10% owner",
+"ticker": "VANI",
+"company": "Vivani Medical, Inc.",
+"insider": "Williams Gregg",
+"role": "Director, 10% owner",
 "insider_type": "Person",
-"shares": 45495,
-"price": 1.99,
-"value_usd": 90535,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2159016/000149315226054611/0001493152-26-054611-index.htm"
+"shares": 20104,
+"price": 1.32,
+"value_usd": 26537,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1624919/000175392626002260/0001753926-26-002260-index.htm"
 },
 {
 "seen_utc": "2026-11-30 17:46",
@@ -24996,6 +24983,19 @@
 "shares": 41800,
 "price": 2.91,
 "value_usd": 121638,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2159016/000149315226054611/0001493152-26-054611-index.htm"
+},
+{
+"seen_utc": "2026-11-30 17:46",
+"trade_date": "2026-11-25",
+"ticker": "BBCI",
+"company": "Bradbury Capital Inc.",
+"insider": "LOO SEE YUEN",
+"role": "Chief Executive Officer, Director, 10% owner",
+"insider_type": "Person",
+"shares": 45495,
+"price": 1.99,
+"value_usd": 90535,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/2159016/000149315226054611/0001493152-26-054611-index.htm"
 },
 {
@@ -25039,19 +25039,6 @@
 },
 {
 "seen_utc": "2026-11-30 15:54",
-"trade_date": "2026-11-25",
-"ticker": "RVP",
-"company": "RETRACTABLE TECHNOLOGIES INC",
-"insider": "SHAW THOMAS J",
-"role": "PRESIDENT AND CEO, Director, 10% owner",
-"insider_type": "Person",
-"shares": 4,
-"price": 0.56,
-"value_usd": 2,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1174567/000117456726000003/0001174567-26-000003-index.htm"
-},
-{
-"seen_utc": "2026-11-30 15:54",
 "trade_date": "2026-11-27",
 "ticker": "RVP",
 "company": "RETRACTABLE TECHNOLOGIES INC",
@@ -25061,6 +25048,19 @@
 "shares": 7355,
 "price": 0.5777,
 "value_usd": 4249,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1174567/000117456726000003/0001174567-26-000003-index.htm"
+},
+{
+"seen_utc": "2026-11-30 15:54",
+"trade_date": "2026-11-25",
+"ticker": "RVP",
+"company": "RETRACTABLE TECHNOLOGIES INC",
+"insider": "SHAW THOMAS J",
+"role": "PRESIDENT AND CEO, Director, 10% owner",
+"insider_type": "Person",
+"shares": 4,
+"price": 0.56,
+"value_usd": 2,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1174567/000117456726000003/0001174567-26-000003-index.htm"
 },
 {
@@ -25273,19 +25273,6 @@
 },
 {
 "seen_utc": "2026-11-30 12:05",
-"trade_date": "2026-11-25",
-"ticker": "GDTC",
-"company": "CytoMed Therapeutics Ltd",
-"insider": "Choo Chee Kong",
-"role": "Director, 10% owner",
-"insider_type": "Person",
-"shares": 3300,
-"price": 0.8117,
-"value_usd": 2679,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1970632/000149315226054569/0001493152-26-054569-index.htm"
-},
-{
-"seen_utc": "2026-11-30 12:05",
 "trade_date": "2026-11-27",
 "ticker": "GDTC",
 "company": "CytoMed Therapeutics Ltd",
@@ -25295,6 +25282,19 @@
 "shares": 2200,
 "price": 0.8167,
 "value_usd": 1797,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1970632/000149315226054569/0001493152-26-054569-index.htm"
+},
+{
+"seen_utc": "2026-11-30 12:05",
+"trade_date": "2026-11-25",
+"ticker": "GDTC",
+"company": "CytoMed Therapeutics Ltd",
+"insider": "Choo Chee Kong",
+"role": "Director, 10% owner",
+"insider_type": "Person",
+"shares": 3300,
+"price": 0.8117,
+"value_usd": 2679,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1970632/000149315226054569/0001493152-26-054569-index.htm"
 },
 {
@@ -25455,19 +25455,6 @@
 },
 {
 "seen_utc": "2026-11-28 00:08",
-"trade_date": "2026-11-25",
-"ticker": "LAB",
-"company": "STANDARD BIOTOOLS INC.",
-"insider": "Casdin Partners Master Fund, L.P.",
-"role": "Director, 10% owner",
-"insider_type": "Entity",
-"shares": 100000,
-"price": 0.6217,
-"value_usd": 62170,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1919480/000091957426008286/0000919574-26-008286-index.htm"
-},
-{
-"seen_utc": "2026-11-28 00:08",
 "trade_date": "2026-11-27",
 "ticker": "LAB",
 "company": "STANDARD BIOTOOLS INC.",
@@ -25477,6 +25464,19 @@
 "shares": 85000,
 "price": 0.6395,
 "value_usd": 54358,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1919480/000091957426008286/0000919574-26-008286-index.htm"
+},
+{
+"seen_utc": "2026-11-28 00:08",
+"trade_date": "2026-11-25",
+"ticker": "LAB",
+"company": "STANDARD BIOTOOLS INC.",
+"insider": "Casdin Partners Master Fund, L.P.",
+"role": "Director, 10% owner",
+"insider_type": "Entity",
+"shares": 100000,
+"price": 0.6217,
+"value_usd": 62170,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1919480/000091957426008286/0000919574-26-008286-index.htm"
 },
 {
@@ -25572,19 +25572,6 @@
 },
 {
 "seen_utc": "2026-11-28 00:08",
-"trade_date": "2026-11-25",
-"ticker": "BETA",
-"company": "BETA Technologies, Inc.",
-"insider": "Stone Michael Robert",
-"role": "Director",
-"insider_type": "Person",
-"shares": 40000,
-"price": 15.7812,
-"value_usd": 631248,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2090370/000119312526480448/0001193125-26-480448-index.htm"
-},
-{
-"seen_utc": "2026-11-28 00:08",
 "trade_date": "2026-11-27",
 "ticker": "BETA",
 "company": "BETA Technologies, Inc.",
@@ -25594,6 +25581,19 @@
 "shares": 20000,
 "price": 17.053,
 "value_usd": 341060,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2090370/000119312526480448/0001193125-26-480448-index.htm"
+},
+{
+"seen_utc": "2026-11-28 00:08",
+"trade_date": "2026-11-25",
+"ticker": "BETA",
+"company": "BETA Technologies, Inc.",
+"insider": "Stone Michael Robert",
+"role": "Director",
+"insider_type": "Person",
+"shares": 40000,
+"price": 15.7812,
+"value_usd": 631248,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/2090370/000119312526480448/0001193125-26-480448-index.htm"
 },
 {
@@ -25806,19 +25806,6 @@
 },
 {
 "seen_utc": "2026-11-27 18:40",
-"trade_date": "2026-11-25",
-"ticker": "OM",
-"company": "Outset Medical, Inc.",
-"insider": "Leonard Braden Michael",
-"role": "10% owner",
-"insider_type": "Person",
-"shares": 16187,
-"price": 2.7805,
-"value_usd": 45008,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1484612/000137360426000086/0001373604-26-000086-index.htm"
-},
-{
-"seen_utc": "2026-11-27 18:40",
 "trade_date": "2026-11-27",
 "ticker": "OM",
 "company": "Outset Medical, Inc.",
@@ -25828,6 +25815,19 @@
 "shares": 2900,
 "price": 3.0999,
 "value_usd": 8990,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1484612/000137360426000086/0001373604-26-000086-index.htm"
+},
+{
+"seen_utc": "2026-11-27 18:40",
+"trade_date": "2026-11-25",
+"ticker": "OM",
+"company": "Outset Medical, Inc.",
+"insider": "Leonard Braden Michael",
+"role": "10% owner",
+"insider_type": "Person",
+"shares": 16187,
+"price": 2.7805,
+"value_usd": 45008,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1484612/000137360426000086/0001373604-26-000086-index.htm"
 },
 {
