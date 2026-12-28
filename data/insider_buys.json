@@ -1,5 +1,200 @@
 [
 {
+"seen_utc": "2026-12-28 13:02",
+"trade_date": "2026-12-21",
+"ticker": "VANI",
+"company": "Vivani Medical, Inc.",
+"insider": "Williams Gregg",
+"role": "Director, 10% owner",
+"insider_type": "Person",
+"shares": 1032,
+"price": 1.38,
+"value_usd": 1424,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1624919/000175392626002502/0001753926-26-002502-index.htm"
+},
+{
+"seen_utc": "2026-12-28 13:02",
+"trade_date": "2026-12-22",
+"ticker": "VANI",
+"company": "Vivani Medical, Inc.",
+"insider": "Williams Gregg",
+"role": "Director, 10% owner",
+"insider_type": "Person",
+"shares": 2720,
+"price": 1.38,
+"value_usd": 3754,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1624919/000175392626002502/0001753926-26-002502-index.htm"
+},
+{
+"seen_utc": "2026-12-28 13:02",
+"trade_date": "2026-12-24",
+"ticker": "VANI",
+"company": "Vivani Medical, Inc.",
+"insider": "Williams Gregg",
+"role": "Director, 10% owner",
+"insider_type": "Person",
+"shares": 12191,
+"price": 1.37,
+"value_usd": 16702,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1624919/000175392626002502/0001753926-26-002502-index.htm"
+},
+{
+"seen_utc": "2026-12-28 12:52",
+"trade_date": "2026-12-23",
+"ticker": "GYRO",
+"company": "Gyrodyne, LLC",
+"insider": "TOWERVIEW LLC",
+"role": "10% owner",
+"insider_type": "Entity",
+"shares": 1000,
+"price": 4.25,
+"value_usd": 4250,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1589061/000116657326000011/0001166573-26-000011-index.htm"
+},
+{
+"seen_utc": "2026-12-28 12:52",
+"trade_date": "2026-12-24",
+"ticker": "GYRO",
+"company": "Gyrodyne, LLC",
+"insider": "TOWERVIEW LLC",
+"role": "10% owner",
+"insider_type": "Entity",
+"shares": 215,
+"price": 4.15,
+"value_usd": 892,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1589061/000116657326000011/0001166573-26-000011-index.htm"
+},
+{
+"seen_utc": "2026-12-28 11:58",
+"trade_date": "2026-12-22",
+"ticker": "OWLS",
+"company": "OBOOK HOLDINGS INC.",
+"insider": "YU CHIH CHANG",
+"role": "Director",
+"insider_type": "Person",
+"shares": 1000,
+"price": 0.52,
+"value_usd": 520,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2116299/000211629926000002/0002116299-26-000002-index.htm"
+},
+{
+"seen_utc": "2026-12-28 11:58",
+"trade_date": "2026-12-23",
+"ticker": "OWLS",
+"company": "OBOOK HOLDINGS INC.",
+"insider": "YU CHIH CHANG",
+"role": "Director",
+"insider_type": "Person",
+"shares": 7500,
+"price": 0.4903,
+"value_usd": 3677,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2116299/000211629926000002/0002116299-26-000002-index.htm"
+},
+{
+"seen_utc": "2026-12-28 11:46",
+"trade_date": "2026-12-23-05:00",
+"ticker": "CELZ",
+"company": "CREATIVE MEDICAL TECHNOLOGY HOLDINGS, INC.",
+"insider": "Warbington Timothy",
+"role": "President & CEO, Director, 10% owner",
+"insider_type": "Person",
+"shares": 4000,
+"price": 0.4799,
+"value_usd": 1920,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1674492/000147793226007731/0001477932-26-007731-index.htm"
+},
+{
+"seen_utc": "2026-12-28 11:46",
+"trade_date": "2026-12-24-05:00",
+"ticker": "CELZ",
+"company": "CREATIVE MEDICAL TECHNOLOGY HOLDINGS, INC.",
+"insider": "Warbington Timothy",
+"role": "President & CEO, Director, 10% owner",
+"insider_type": "Person",
+"shares": 4000,
+"price": 0.4714,
+"value_usd": 1886,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1674492/000147793226007731/0001477932-26-007731-index.htm"
+},
+{
+"seen_utc": "2026-12-28 11:46",
+"trade_date": "2026-12-24-05:00",
+"ticker": "CELZ",
+"company": "CREATIVE MEDICAL TECHNOLOGY HOLDINGS, INC.",
+"insider": "Warbington Timothy",
+"role": "President & CEO, Director, 10% owner",
+"insider_type": "Person",
+"shares": 4000,
+"price": 0.4871,
+"value_usd": 1948,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1674492/000147793226007731/0001477932-26-007731-index.htm"
+},
+{
+"seen_utc": "2026-12-28 11:24",
+"trade_date": "2026-12-23",
+"ticker": "OWLS",
+"company": "OBOOK HOLDINGS INC.",
+"insider": "WANG CHUN KAI",
+"role": "Chief Executive Officer, Director",
+"insider_type": "Person",
+"shares": 5387,
+"price": 0.4891,
+"value_usd": 2635,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2109337/000210933726000026/0002109337-26-000026-index.htm"
+},
+{
+"seen_utc": "2026-12-28 11:14",
+"trade_date": "2026-12-22",
+"ticker": "MSC",
+"company": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd",
+"insider": "HO LAWRENCE YAU LUNG",
+"role": "Director",
+"insider_type": "Person",
+"shares": 9564,
+"price": 0.2636,
+"value_usd": 2521,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1958709/000119312526509112/0001193125-26-509112-index.htm"
+},
+{
+"seen_utc": "2026-12-28 11:14",
+"trade_date": "2026-12-23",
+"ticker": "MSC",
+"company": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd",
+"insider": "HO LAWRENCE YAU LUNG",
+"role": "Director",
+"insider_type": "Person",
+"shares": 9444,
+"price": 0.2475,
+"value_usd": 2337,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1958709/000119312526509112/0001193125-26-509112-index.htm"
+},
+{
+"seen_utc": "2026-12-28 11:13",
+"trade_date": "2026-12-16",
+"ticker": "SPKLU",
+"company": "Spark I Acquisition Corp",
+"insider": "Jang Kurtis",
+"role": "Chief Operating Officer, Director",
+"insider_type": "Person",
+"shares": 105,
+"price": 11.9,
+"value_usd": 1250,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1988478/000110465926140735/0001104659-26-140735-index.htm"
+},
+{
+"seen_utc": "2026-12-28 11:12",
+"trade_date": "2026-12-22",
+"ticker": "SSII",
+"company": "SS Innovations International, Inc.",
+"insider": "Adams Timothy P.",
+"role": "Director",
+"insider_type": "Person",
+"shares": 1885,
+"price": 1.25,
+"value_usd": 2356,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2035070/000121390026132713/0001213900-26-132713-index.htm"
+},
+{
 "seen_utc": "2026-12-24 00:49",
 "trade_date": "2026-12-23",
 "ticker": "JUSH",
@@ -19332,19 +19527,6 @@
 },
 {
 "seen_utc": "2026-12-04 20:20",
-"trade_date": "2026-11-27",
-"ticker": "CRESY",
-"company": "CRESUD INC",
-"insider": "Elsztain Alejandro Gustavo",
-"role": "Director",
-"insider_type": "Person",
-"shares": 12990,
-"price": 0.87,
-"value_usd": 11301,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2119764/000211976426000044/0002119764-26-000044-index.htm"
-},
-{
-"seen_utc": "2026-12-04 20:20",
 "trade_date": "2026-11-30",
 "ticker": "CRESY",
 "company": "CRESUD INC",
@@ -19380,6 +19562,19 @@
 "shares": 14077,
 "price": 0.82,
 "value_usd": 11543,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2119764/000211976426000044/0002119764-26-000044-index.htm"
+},
+{
+"seen_utc": "2026-12-04 20:20",
+"trade_date": "2026-11-27",
+"ticker": "CRESY",
+"company": "CRESUD INC",
+"insider": "Elsztain Alejandro Gustavo",
+"role": "Director",
+"insider_type": "Person",
+"shares": 12990,
+"price": 0.87,
+"value_usd": 11301,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/2119764/000211976426000044/0002119764-26-000044-index.htm"
 },
 {
@@ -20541,6 +20736,45 @@
 },
 {
 "seen_utc": "2026-12-03 14:16",
+"trade_date": "2026-11-30",
+"ticker": "STCB",
+"company": "Starco Brands, Inc.",
+"insider": "Sklar Ross Jeffery",
+"role": "CEO, Director, 10% owner",
+"insider_type": "Person",
+"shares": 20000,
+"price": 0.031,
+"value_usd": 620,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1652948/000149315226055179/0001493152-26-055179-index.htm"
+},
+{
+"seen_utc": "2026-12-03 14:16",
+"trade_date": "2026-12-01",
+"ticker": "STCB",
+"company": "Starco Brands, Inc.",
+"insider": "Sklar Ross Jeffery",
+"role": "CEO, Director, 10% owner",
+"insider_type": "Person",
+"shares": 20000,
+"price": 0.032,
+"value_usd": 640,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1652948/000149315226055179/0001493152-26-055179-index.htm"
+},
+{
+"seen_utc": "2026-12-03 14:16",
+"trade_date": "2026-12-01",
+"ticker": "STCB",
+"company": "Starco Brands, Inc.",
+"insider": "Sklar Ross Jeffery",
+"role": "CEO, Director, 10% owner",
+"insider_type": "Person",
+"shares": 180000,
+"price": 0.035,
+"value_usd": 6300,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1652948/000149315226055179/0001493152-26-055179-index.htm"
+},
+{
+"seen_utc": "2026-12-03 14:16",
 "trade_date": "2026-11-27",
 "ticker": "STCB",
 "company": "Starco Brands, Inc.",
@@ -20693,45 +20927,6 @@
 "shares": 20000,
 "price": 0.024,
 "value_usd": 480,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1652948/000149315226055179/0001493152-26-055179-index.htm"
-},
-{
-"seen_utc": "2026-12-03 14:16",
-"trade_date": "2026-11-30",
-"ticker": "STCB",
-"company": "Starco Brands, Inc.",
-"insider": "Sklar Ross Jeffery",
-"role": "CEO, Director, 10% owner",
-"insider_type": "Person",
-"shares": 20000,
-"price": 0.031,
-"value_usd": 620,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1652948/000149315226055179/0001493152-26-055179-index.htm"
-},
-{
-"seen_utc": "2026-12-03 14:16",
-"trade_date": "2026-12-01",
-"ticker": "STCB",
-"company": "Starco Brands, Inc.",
-"insider": "Sklar Ross Jeffery",
-"role": "CEO, Director, 10% owner",
-"insider_type": "Person",
-"shares": 20000,
-"price": 0.032,
-"value_usd": 640,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1652948/000149315226055179/0001493152-26-055179-index.htm"
-},
-{
-"seen_utc": "2026-12-03 14:16",
-"trade_date": "2026-12-01",
-"ticker": "STCB",
-"company": "Starco Brands, Inc.",
-"insider": "Sklar Ross Jeffery",
-"role": "CEO, Director, 10% owner",
-"insider_type": "Person",
-"shares": 180000,
-"price": 0.035,
-"value_usd": 6300,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1652948/000149315226055179/0001493152-26-055179-index.htm"
 },
 {
@@ -22049,19 +22244,6 @@
 },
 {
 "seen_utc": "2026-12-02 12:12",
-"trade_date": "2026-11-27",
-"ticker": "EONR",
-"company": "EON Resources Inc.",
-"insider": "Trotter Mitchell",
-"role": "Chief Financial Officer, Director",
-"insider_type": "Person",
-"shares": 1000,
-"price": 0.22,
-"value_usd": 220,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2003099/000143774926038614/0001437749-26-038614-index.htm"
-},
-{
-"seen_utc": "2026-12-02 12:12",
 "trade_date": "2026-11-30",
 "ticker": "EONR",
 "company": "EON Resources Inc.",
@@ -22098,6 +22280,19 @@
 "price": 0.2119,
 "value_usd": 2119,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/2010721/000143774926038612/0001437749-26-038612-index.htm"
+},
+{
+"seen_utc": "2026-12-02 12:12",
+"trade_date": "2026-11-27",
+"ticker": "EONR",
+"company": "EON Resources Inc.",
+"insider": "Trotter Mitchell",
+"role": "Chief Financial Officer, Director",
+"insider_type": "Person",
+"shares": 1000,
+"price": 0.22,
+"value_usd": 220,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2003099/000143774926038614/0001437749-26-038614-index.htm"
 },
 {
 "seen_utc": "2026-12-02 11:28",
@@ -22179,19 +22374,6 @@
 },
 {
 "seen_utc": "2026-12-02 02:33",
-"trade_date": "2026-11-27",
-"ticker": "EONR",
-"company": "EON Resources Inc.",
-"insider": "Salvucci Joseph V Sr",
-"role": "Director",
-"insider_type": "Person",
-"shares": 178988,
-"price": 0.2265,
-"value_usd": 40541,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1911913/000121390026125646/0001213900-26-125646-index.htm"
-},
-{
-"seen_utc": "2026-12-02 02:33",
 "trade_date": "2026-11-30",
 "ticker": "EONR",
 "company": "EON Resources Inc.",
@@ -22204,17 +22386,17 @@
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1911913/000121390026125646/0001213900-26-125646-index.htm"
 },
 {
-"seen_utc": "2026-12-02 00:26",
+"seen_utc": "2026-12-02 02:33",
 "trade_date": "2026-11-27",
-"ticker": "PLBY",
-"company": "Playboy, Inc.",
-"insider": "Docler Holding S.a r.l.",
-"role": "Director, 10% owner",
-"insider_type": "Entity",
-"shares": 150966,
-"price": 1.2936,
-"value_usd": 195290,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2053703/000101297526001130/0001012975-26-001130-index.htm"
+"ticker": "EONR",
+"company": "EON Resources Inc.",
+"insider": "Salvucci Joseph V Sr",
+"role": "Director",
+"insider_type": "Person",
+"shares": 178988,
+"price": 0.2265,
+"value_usd": 40541,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1911913/000121390026125646/0001213900-26-125646-index.htm"
 },
 {
 "seen_utc": "2026-12-02 00:26",
@@ -22245,15 +22427,15 @@
 {
 "seen_utc": "2026-12-02 00:26",
 "trade_date": "2026-11-27",
-"ticker": "EPSN",
-"company": "Epsilon Energy Ltd.",
-"insider": "Stabell Jason",
-"role": "Chief Executive Officer, Director",
-"insider_type": "Person",
-"shares": 12504,
-"price": 5.4,
-"value_usd": 67522,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1937240/000110465926133488/0001104659-26-133488-index.htm"
+"ticker": "PLBY",
+"company": "Playboy, Inc.",
+"insider": "Docler Holding S.a r.l.",
+"role": "Director, 10% owner",
+"insider_type": "Entity",
+"shares": 150966,
+"price": 1.2936,
+"value_usd": 195290,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2053703/000101297526001130/0001012975-26-001130-index.htm"
 },
 {
 "seen_utc": "2026-12-02 00:26",
@@ -22282,6 +22464,19 @@
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1937240/000110465926133488/0001104659-26-133488-index.htm"
 },
 {
+"seen_utc": "2026-12-02 00:26",
+"trade_date": "2026-11-27",
+"ticker": "EPSN",
+"company": "Epsilon Energy Ltd.",
+"insider": "Stabell Jason",
+"role": "Chief Executive Officer, Director",
+"insider_type": "Person",
+"shares": 12504,
+"price": 5.4,
+"value_usd": 67522,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1937240/000110465926133488/0001104659-26-133488-index.htm"
+},
+{
 "seen_utc": "2026-12-02 00:15",
 "trade_date": "2026-12-01",
 "ticker": "CWD",
@@ -22293,6 +22488,19 @@
 "price": 0.3275,
 "value_usd": 8188,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1952983/000195298326000006/0001952983-26-000006-index.htm"
+},
+{
+"seen_utc": "2026-12-02 00:15",
+"trade_date": "2026-11-30",
+"ticker": "CWD",
+"company": "CaliberCos Inc.",
+"insider": "Taylor Lawrence X. III",
+"role": "Director",
+"insider_type": "Person",
+"shares": 18000,
+"price": 0.3299,
+"value_usd": 5938,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1903112/000190311226000006/0001903112-26-000006-index.htm"
 },
 {
 "seen_utc": "2026-12-02 00:15",
@@ -22309,16 +22517,16 @@
 },
 {
 "seen_utc": "2026-12-02 00:15",
-"trade_date": "2026-11-30",
-"ticker": "CWD",
-"company": "CaliberCos Inc.",
-"insider": "Taylor Lawrence X. III",
-"role": "Director",
+"trade_date": "2026-12-01",
+"ticker": "BHR",
+"company": "Braemar Hotels & Resorts Inc.",
+"insider": "Coe Justin",
+"role": "CFO and CAO",
 "insider_type": "Person",
-"shares": 18000,
-"price": 0.3299,
-"value_usd": 5938,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1903112/000190311226000006/0001903112-26-000006-index.htm"
+"shares": 475,
+"price": 16.87,
+"value_usd": 8013,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2004625/000110465926133485/0001104659-26-133485-index.htm"
 },
 {
 "seen_utc": "2026-12-02 00:15",
@@ -22344,19 +22552,6 @@
 "shares": 1004,
 "price": 16.91,
 "value_usd": 16978,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2004625/000110465926133485/0001104659-26-133485-index.htm"
-},
-{
-"seen_utc": "2026-12-02 00:15",
-"trade_date": "2026-12-01",
-"ticker": "BHR",
-"company": "Braemar Hotels & Resorts Inc.",
-"insider": "Coe Justin",
-"role": "CFO and CAO",
-"insider_type": "Person",
-"shares": 475,
-"price": 16.87,
-"value_usd": 8013,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/2004625/000110465926133485/0001104659-26-133485-index.htm"
 },
 {
@@ -23037,19 +23232,6 @@
 },
 {
 "seen_utc": "2026-12-01 17:11",
-"trade_date": "2026-11-27",
-"ticker": "CHRN",
-"company": "ChronoScale Holdings Corp",
-"insider": "Cummins Wes",
-"role": "Director",
-"insider_type": "Person",
-"shares": 40000,
-"price": 10.11,
-"value_usd": 404400,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226054803/0001493152-26-054803-index.htm"
-},
-{
-"seen_utc": "2026-12-01 17:11",
 "trade_date": "2026-11-30",
 "ticker": "CHRN",
 "company": "ChronoScale Holdings Corp",
@@ -23059,6 +23241,19 @@
 "shares": 60000,
 "price": 9.83,
 "value_usd": 589800,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226054803/0001493152-26-054803-index.htm"
+},
+{
+"seen_utc": "2026-12-01 17:11",
+"trade_date": "2026-11-27",
+"ticker": "CHRN",
+"company": "ChronoScale Holdings Corp",
+"insider": "Cummins Wes",
+"role": "Director",
+"insider_type": "Person",
+"shares": 40000,
+"price": 10.11,
+"value_usd": 404400,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226054803/0001493152-26-054803-index.htm"
 },
 {
@@ -23167,6 +23362,19 @@
 },
 {
 "seen_utc": "2026-12-01 13:31",
+"trade_date": "2026-11-30",
+"ticker": "SRTA",
+"company": "Strata Critical Medical, Inc.",
+"insider": "LAUCK ANDREW",
+"role": "Director",
+"insider_type": "Person",
+"shares": 5000,
+"price": 4.77,
+"value_usd": 23850,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1970526/000162828026076347/0001628280-26-076347-index.htm"
+},
+{
+"seen_utc": "2026-12-01 13:31",
 "trade_date": "2026-11-27",
 "ticker": "SRTA",
 "company": "Strata Critical Medical, Inc.",
@@ -23192,19 +23400,6 @@
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1859732/000162828026076348/0001628280-26-076348-index.htm"
 },
 {
-"seen_utc": "2026-12-01 13:31",
-"trade_date": "2026-11-30",
-"ticker": "SRTA",
-"company": "Strata Critical Medical, Inc.",
-"insider": "LAUCK ANDREW",
-"role": "Director",
-"insider_type": "Person",
-"shares": 5000,
-"price": 4.77,
-"value_usd": 23850,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1970526/000162828026076347/0001628280-26-076347-index.htm"
-},
-{
 "seen_utc": "2026-12-01 13:10",
 "trade_date": "2026-11-30",
 "ticker": "ARAI",
@@ -23216,19 +23411,6 @@
 "price": 1.822,
 "value_usd": 18220,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/2070148/000149315226054767/0001493152-26-054767-index.htm"
-},
-{
-"seen_utc": "2026-12-01 11:26",
-"trade_date": "2026-11-27",
-"ticker": "OWLS",
-"company": "OBOOK HOLDINGS INC.",
-"insider": "WANG CHUN KAI",
-"role": "Chief Executive Officer, Director",
-"insider_type": "Person",
-"shares": 551,
-"price": 2.2362,
-"value_usd": 1232,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2109337/000210933726000022/0002109337-26-000022-index.htm"
 },
 {
 "seen_utc": "2026-12-01 11:26",
@@ -23244,17 +23426,17 @@
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/2109337/000210933726000022/0002109337-26-000022-index.htm"
 },
 {
-"seen_utc": "2026-12-01 11:13",
+"seen_utc": "2026-12-01 11:26",
 "trade_date": "2026-11-27",
-"ticker": "YUMC",
-"company": "Yum China Holdings, Inc.",
-"insider": "DIMITRIEF ALEXANDER",
-"role": "Director",
+"ticker": "OWLS",
+"company": "OBOOK HOLDINGS INC.",
+"insider": "WANG CHUN KAI",
+"role": "Chief Executive Officer, Director",
 "insider_type": "Person",
-"shares": 2500,
-"price": 53.065,
-"value_usd": 132662,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1673358/000167335826000171/0001673358-26-000171-index.htm"
+"shares": 551,
+"price": 2.2362,
+"value_usd": 1232,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2109337/000210933726000022/0002109337-26-000022-index.htm"
 },
 {
 "seen_utc": "2026-12-01 11:13",
@@ -23270,17 +23452,17 @@
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1673358/000167335826000171/0001673358-26-000171-index.htm"
 },
 {
-"seen_utc": "2026-12-01 11:12",
+"seen_utc": "2026-12-01 11:13",
 "trade_date": "2026-11-27",
-"ticker": "YSG",
-"company": "Yatsen Holding Ltd",
-"insider": "Yang Donghao",
-"role": "Chief Financial Officer, Director",
+"ticker": "YUMC",
+"company": "Yum China Holdings, Inc.",
+"insider": "DIMITRIEF ALEXANDER",
+"role": "Director",
 "insider_type": "Person",
-"shares": 260000,
-"price": 0.0983,
-"value_usd": 25558,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1819580/000119312526482797/0001193125-26-482797-index.htm"
+"shares": 2500,
+"price": 53.065,
+"value_usd": 132662,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1673358/000167335826000171/0001673358-26-000171-index.htm"
 },
 {
 "seen_utc": "2026-12-01 11:12",
@@ -23293,6 +23475,19 @@
 "shares": 574000,
 "price": 0.1057,
 "value_usd": 60672,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1819580/000119312526482797/0001193125-26-482797-index.htm"
+},
+{
+"seen_utc": "2026-12-01 11:12",
+"trade_date": "2026-11-27",
+"ticker": "YSG",
+"company": "Yatsen Holding Ltd",
+"insider": "Yang Donghao",
+"role": "Chief Financial Officer, Director",
+"insider_type": "Person",
+"shares": 260000,
+"price": 0.0983,
+"value_usd": 25558,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1819580/000119312526482797/0001193125-26-482797-index.htm"
 },
 {
@@ -23518,19 +23713,6 @@
 },
 {
 "seen_utc": "2026-12-01 00:19",
-"trade_date": "2026-11-27",
-"ticker": "API",
-"company": "Agora, Inc.",
-"insider": "Zhao Bin",
-"role": "Chief Executive Officer, Director",
-"insider_type": "Person",
-"shares": 36732,
-"price": 3.4384,
-"value_usd": 126299,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1843236/000119312526482447/0001193125-26-482447-index.htm"
-},
-{
-"seen_utc": "2026-12-01 00:19",
 "trade_date": "2026-11-30",
 "ticker": "API",
 "company": "Agora, Inc.",
@@ -23540,6 +23722,19 @@
 "shares": 39141,
 "price": 3.4035,
 "value_usd": 133216,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1843236/000119312526482447/0001193125-26-482447-index.htm"
+},
+{
+"seen_utc": "2026-12-01 00:19",
+"trade_date": "2026-11-27",
+"ticker": "API",
+"company": "Agora, Inc.",
+"insider": "Zhao Bin",
+"role": "Chief Executive Officer, Director",
+"insider_type": "Person",
+"shares": 36732,
+"price": 3.4384,
+"value_usd": 126299,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1843236/000119312526482447/0001193125-26-482447-index.htm"
 },
 {
@@ -23596,19 +23791,6 @@
 },
 {
 "seen_utc": "2026-12-01 00:08",
-"trade_date": "2026-11-27",
-"ticker": "MOBI",
-"company": "Mobia Medical, Inc.",
-"insider": "Ellison Douglas T",
-"role": "Chief Commercial Officer",
-"insider_type": "Person",
-"shares": 2000,
-"price": 14.05,
-"value_usd": 28100,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1489993/000119312526482442/0001193125-26-482442-index.htm"
-},
-{
-"seen_utc": "2026-12-01 00:08",
 "trade_date": "2026-11-30",
 "ticker": "MOBI",
 "company": "Mobia Medical, Inc.",
@@ -23618,6 +23800,19 @@
 "shares": 5000,
 "price": 14.27,
 "value_usd": 71350,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1489993/000119312526482442/0001193125-26-482442-index.htm"
+},
+{
+"seen_utc": "2026-12-01 00:08",
+"trade_date": "2026-11-27",
+"ticker": "MOBI",
+"company": "Mobia Medical, Inc.",
+"insider": "Ellison Douglas T",
+"role": "Chief Commercial Officer",
+"insider_type": "Person",
+"shares": 2000,
+"price": 14.05,
+"value_usd": 28100,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1489993/000119312526482442/0001193125-26-482442-index.htm"
 },
 {
@@ -23895,19 +24090,6 @@
 },
 {
 "seen_utc": "2026-11-30 22:41",
-"trade_date": "2026-11-27",
-"ticker": "LEE",
-"company": "LEE ENTERPRISES, Inc",
-"insider": "Hoffmann David Henry",
-"role": "Director, 10% owner",
-"insider_type": "Person",
-"shares": 8741,
-"price": 7.05,
-"value_usd": 61624,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/2111899/000118301026000072/0001183010-26-000072-index.htm"
-},
-{
-"seen_utc": "2026-11-30 22:41",
 "trade_date": "2026-11-30",
 "ticker": "LEE",
 "company": "LEE ENTERPRISES, Inc",
@@ -23917,6 +24099,19 @@
 "shares": 10029,
 "price": 7.04,
 "value_usd": 70604,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/2111899/000118301026000072/0001183010-26-000072-index.htm"
+},
+{
+"seen_utc": "2026-11-30 22:41",
+"trade_date": "2026-11-27",
+"ticker": "LEE",
+"company": "LEE ENTERPRISES, Inc",
+"insider": "Hoffmann David Henry",
+"role": "Director, 10% owner",
+"insider_type": "Person",
+"shares": 8741,
+"price": 7.05,
+"value_usd": 61624,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/2111899/000118301026000072/0001183010-26-000072-index.htm"
 },
 {
@@ -24337,19 +24532,6 @@
 },
 {
 "seen_utc": "2026-11-30 21:49",
-"trade_date": "2026-11-27",
-"ticker": "OPNW",
-"company": "OpenWorld, Inc.",
-"insider": "Stedham Adam H",
-"role": "President, Precision Logistics",
-"insider_type": "Person",
-"shares": 3494,
-"price": 0.5,
-"value_usd": 1747,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1723447/000089183926000511/0000891839-26-000511-index.htm"
-},
-{
-"seen_utc": "2026-11-30 21:49",
 "trade_date": "2026-11-30",
 "ticker": "OPNW",
 "company": "OpenWorld, Inc.",
@@ -24359,6 +24541,19 @@
 "shares": 18365,
 "price": 0.5,
 "value_usd": 9182,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1723447/000089183926000511/0000891839-26-000511-index.htm"
+},
+{
+"seen_utc": "2026-11-30 21:49",
+"trade_date": "2026-11-27",
+"ticker": "OPNW",
+"company": "OpenWorld, Inc.",
+"insider": "Stedham Adam H",
+"role": "President, Precision Logistics",
+"insider_type": "Person",
+"shares": 3494,
+"price": 0.5,
+"value_usd": 1747,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1723447/000089183926000511/0000891839-26-000511-index.htm"
 },
 {
@@ -24714,19 +24909,6 @@
 },
 {
 "seen_utc": "2026-11-30 21:08",
-"trade_date": "2026-11-27",
-"ticker": "DRIO",
-"company": "DarioHealth Corp.",
-"insider": "MCGRATH DENNIS M",
-"role": "Director",
-"insider_type": "Person",
-"shares": 3000,
-"price": 1.705,
-"value_usd": 5115,
-"sec_filing": "https://www.sec.gov/Archives/edgar/data/1533998/000110465926132810/0001104659-26-132810-index.htm"
-},
-{
-"seen_utc": "2026-11-30 21:08",
 "trade_date": "2026-11-30",
 "ticker": "DRIO",
 "company": "DarioHealth Corp.",
@@ -24736,6 +24918,19 @@
 "shares": 6000,
 "price": 1.82,
 "value_usd": 10920,
+"sec_filing": "https://www.sec.gov/Archives/edgar/data/1533998/000110465926132810/0001104659-26-132810-index.htm"
+},
+{
+"seen_utc": "2026-11-30 21:08",
+"trade_date": "2026-11-27",
+"ticker": "DRIO",
+"company": "DarioHealth Corp.",
+"insider": "MCGRATH DENNIS M",
+"role": "Director",
+"insider_type": "Person",
+"shares": 3000,
+"price": 1.705,
+"value_usd": 5115,
 "sec_filing": "https://www.sec.gov/Archives/edgar/data/1533998/000110465926132810/0001104659-26-132810-index.htm"
 },
 {
