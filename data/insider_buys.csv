@@ -1,4 +1,12 @@
 seen_utc,trade_date,ticker,company,insider,role,insider_type,shares,price,value_usd,sec_filing
+2026-12-29 20:59,2026-12-29,RICK,"RCI HOSPITALITY HOLDINGS, INC.",Molina Albert M.,Interim CFO,Person,400,21.5,8600,https://www.sec.gov/Archives/edgar/data/2100529/000162828026081401/0001628280-26-081401-index.htm
+2026-12-29 20:59,2026-12-28,CULP,CULP INC,CULP ROBERT GEORGE IV,"President & CEO, Director",Person,4417,4.17,18419,https://www.sec.gov/Archives/edgar/data/1294280/000129428026000010/0001294280-26-000010-index.htm
+2026-12-29 20:35,2026-12-24,GWRS,"Global Water Resources, Inc.",Cohn Andrew M.,Director,Person,499,6.48,3234,https://www.sec.gov/Archives/edgar/data/1696663/000162828026081399/0001628280-26-081399-index.htm
+2026-12-29 20:34,2026-12-28,BPRE,Bluerock Private Real Estate Fund,KAMFAR RAMIN,Director,Person,75000,11.6377,872828,https://www.sec.gov/Archives/edgar/data/1551047/000139834426022410/0001398344-26-022410-index.htm
+2026-12-29 15:59,2026-12-17,NTB,Bank of N.T. Butterfield & Son Ltd,Lynch Mark T,Director,Person,1818,51.15,92991,https://www.sec.gov/Archives/edgar/data/1829065/000165324226000191/0001653242-26-000191-index.htm
+2026-12-29 15:35,2026-12-24,QNBC,QNB CORP.,Bimes Randy S.,Director,Person,241,41.43,10000,https://www.sec.gov/Archives/edgar/data/1814053/000181405326000004/0001814053-26-000004-index.htm
+2026-12-29 14:22,2026-12-24,MDXG,"MIMEDX GROUP, INC.",Capper Joseph H,"Chief Executive Officer, Director",Person,286500,3.3451,958371,https://www.sec.gov/Archives/edgar/data/1456817/000137633926000101/0001376339-26-000101-index.htm
+2026-12-29 13:36,2026-12-24,SAGT,SAGTEC GLOBAL Ltd,Ng Chen Lok,"Chief Executive Officer, Director, 10% owner",Person,3850000,1.5,5775000,https://www.sec.gov/Archives/edgar/data/2070001/000121390026133349/0001213900-26-133349-index.htm
 2026-12-29 11:42,2026-12-24,OWLS,OBOOK HOLDINGS INC.,WANG CHUN KAI,"Chief Executive Officer, Director",Person,2400,0.4856,1165,https://www.sec.gov/Archives/edgar/data/2109337/000210933726000027/0002109337-26-000027-index.htm
 2026-12-29 11:42,2026-12-28,OWLS,OBOOK HOLDINGS INC.,WANG CHUN KAI,"Chief Executive Officer, Director",Person,701,0.4536,318,https://www.sec.gov/Archives/edgar/data/2109337/000210933726000027/0002109337-26-000027-index.htm
 2026-12-29 11:10,2026-12-24,VFS,VinFast Auto Ltd.,Vuong Pham Nhat,Director,Person,114637264,,,https://www.sec.gov/Archives/edgar/data/1998523/000118518526006266/0001185185-26-006266-index.htm
